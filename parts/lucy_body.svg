@@ -1,0 +1,572 @@
+<!-- DEFS_START -->
+<defs>
+  <!-- Boot & lower leg gradients -->
+  <linearGradient id="lb_boot_main" x1="180" y1="365" x2="355" y2="395" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#010826"/>
+    <stop offset="45%" stop-color="#040924"/>
+    <stop offset="85%" stop-color="#050b2c"/>
+    <stop offset="100%" stop-color="#07103a"/>
+  </linearGradient>
+  <linearGradient id="lb_boot_back" x1="214" y1="354" x2="340" y2="365" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#0b184e"/>
+    <stop offset="28%" stop-color="#192a65"/>
+    <stop offset="65%" stop-color="#0e1e58"/>
+    <stop offset="100%" stop-color="#09174e"/>
+  </linearGradient>
+  <linearGradient id="lb_boot_knee_hi" x1="313" y1="352" x2="337" y2="358" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#5e6ac9"/>
+    <stop offset="55%" stop-color="#5461c2"/>
+    <stop offset="100%" stop-color="#4855b6"/>
+  </linearGradient>
+  <linearGradient id="lb_boot_calf_panel" x1="322" y1="376" x2="353" y2="395" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#0b1855"/>
+    <stop offset="55%" stop-color="#08144a"/>
+    <stop offset="100%" stop-color="#050e3b"/>
+  </linearGradient>
+  <radialGradient id="lb_boot_pink" cx="239" cy="368.5" r="8.2" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#9e56a8"/>
+    <stop offset="55%" stop-color="#6e3a88"/>
+    <stop offset="100%" stop-color="#221242" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="lb_boot_cyan1" cx="239.2" cy="359.6" r="4" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#7cd0ff"/>
+    <stop offset="50%" stop-color="#2c7ec4"/>
+    <stop offset="100%" stop-color="#082058" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="lb_boot_cyan2" cx="279" cy="358.2" r="3.4" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#64c0eb"/>
+    <stop offset="55%" stop-color="#1e6296"/>
+    <stop offset="100%" stop-color="#071a4e" stop-opacity="0"/>
+  </radialGradient>
+
+  <!-- Thigh, hip & flowing netrunner suit gradients -->
+  <linearGradient id="lb_thigh_navy" x1="350" y1="330" x2="465" y2="391" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#07174d"/>
+    <stop offset="52%" stop-color="#051447"/>
+    <stop offset="100%" stop-color="#051242"/>
+  </linearGradient>
+  <linearGradient id="lb_leg_stripe" x1="348" y1="361" x2="410" y2="310" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#5c62c7"/>
+    <stop offset="45%" stop-color="#606dc9"/>
+    <stop offset="85%" stop-color="#6171d3"/>
+    <stop offset="100%" stop-color="#6876d5"/>
+  </linearGradient>
+  <linearGradient id="lb_hip_orchid" x1="410" y1="306" x2="516" y2="306" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#e8bdfa"/>
+    <stop offset="18%" stop-color="#f0c9ff"/>
+    <stop offset="44%" stop-color="#ecc4fe"/>
+    <stop offset="56%" stop-color="#eac2fb"/>
+    <stop offset="68%" stop-color="#9b98de"/>
+    <stop offset="82%" stop-color="#4e68ba"/>
+    <stop offset="100%" stop-color="#2c4490"/>
+  </linearGradient>
+  <linearGradient id="lb_waist_skin" x1="478" y1="302" x2="528" y2="328" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#3a57a4"/>
+    <stop offset="42%" stop-color="#324e9a"/>
+    <stop offset="78%" stop-color="#253e86"/>
+    <stop offset="100%" stop-color="#1b3070"/>
+  </linearGradient>
+  <linearGradient id="lb_waist_rim" x1="484" y1="305" x2="526" y2="305" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#4e68ba"/>
+    <stop offset="48%" stop-color="#3552a2"/>
+    <stop offset="85%" stop-color="#253f8a"/>
+    <stop offset="100%" stop-color="#192e6e"/>
+  </linearGradient>
+  <linearGradient id="lb_hip_blue_upper" x1="418" y1="308" x2="458" y2="317" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#3d52a6"/>
+    <stop offset="60%" stop-color="#374c9f"/>
+    <stop offset="100%" stop-color="#2c4495"/>
+  </linearGradient>
+  <linearGradient id="lb_hip_blue_vert" x1="456" y1="302" x2="445" y2="341" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#2d4b9f"/>
+    <stop offset="55%" stop-color="#234293"/>
+    <stop offset="100%" stop-color="#193884"/>
+  </linearGradient>
+  <linearGradient id="lb_hip_blue_right" x1="464" y1="308" x2="496" y2="322" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#374c9a"/>
+    <stop offset="48%" stop-color="#304896"/>
+    <stop offset="82%" stop-color="#243a84"/>
+    <stop offset="100%" stop-color="#1b2f72"/>
+  </linearGradient>
+  <linearGradient id="lb_strap_grad" x1="468" y1="303" x2="455" y2="358" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#070d33"/>
+    <stop offset="50%" stop-color="#030829"/>
+    <stop offset="100%" stop-color="#040728"/>
+  </linearGradient>
+
+  <!-- Bodysuit, bare right shoulder & jacket gradients -->
+  <linearGradient id="lb_bodysuit" x1="480" y1="310" x2="585" y2="392" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#040d37"/>
+    <stop offset="55%" stop-color="#030b32"/>
+    <stop offset="100%" stop-color="#050b2b"/>
+  </linearGradient>
+  <linearGradient id="lb_arm_skin" x1="617" y1="300" x2="590" y2="338" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#3d61ae"/>
+    <stop offset="48%" stop-color="#3658a4"/>
+    <stop offset="86%" stop-color="#2e4e98"/>
+    <stop offset="100%" stop-color="#2a4990"/>
+  </linearGradient>
+  <linearGradient id="lb_arm_rim" x1="609" y1="298.5" x2="619.5" y2="338" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#dce8ff"/>
+    <stop offset="22%" stop-color="#b4c8f4"/>
+    <stop offset="58%" stop-color="#6d83c0"/>
+    <stop offset="85%" stop-color="#9aa9d6"/>
+    <stop offset="100%" stop-color="#bcc8e8"/>
+  </linearGradient>
+  <linearGradient id="lb_jacket_collar" x1="576" y1="343" x2="645" y2="345" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#040b31"/>
+    <stop offset="55%" stop-color="#030c2e"/>
+    <stop offset="84%" stop-color="#06153c"/>
+    <stop offset="100%" stop-color="#081a44"/>
+  </linearGradient>
+  <linearGradient id="lb_jacket_blue" x1="632" y1="349" x2="581" y2="393" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#234fa6"/>
+    <stop offset="45%" stop-color="#2049a2"/>
+    <stop offset="82%" stop-color="#1f469f"/>
+    <stop offset="100%" stop-color="#1c4198"/>
+  </linearGradient>
+  <linearGradient id="lb_jacket_overlap" x1="572" y1="376" x2="581" y2="376" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#040b2f"/>
+    <stop offset="55%" stop-color="#081748"/>
+    <stop offset="100%" stop-color="#1a3d91"/>
+  </linearGradient>
+
+  <!-- Soft hip glow filter -->
+  <filter id="lb_hip_glow" x="-10%" y="-30%" width="120%" height="160%">
+    <feGaussianBlur stdDeviation="1.05" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+<!-- DEFS_END -->
+<!-- CONTENT_START -->
+<g id="part-lucy-body">
+
+  <!-- ==================== 1. CONNECTING SLENDER BARE WAIST & HIGH-CUT NETRUNNER LEOTARD BEHIND DAVID (REFERENCE: CDPR COSPLAY GUIDE & TRIGGER SHEET) ==================== -->
+  <!-- Continuous slender bare-skin right waist / oblique sweeping from white shorts & utility belt up into cropped white jacket -->
+  <path d="M 466.0 296.8
+           C 476.0 298.8 486.0 303.2 496.5 308.0
+           C 503.5 311.2 509.5 312.6 515.5 310.8
+           C 521.5 309.0 526.0 304.0 530.5 297.5
+           L 542.0 302.0
+           L 542.0 393.5
+           L 452.0 393.5
+           Z"
+        fill="url(#lb_waist_skin)"/>
+  <!-- Soft twilight-blue rim along concave upper bare-skin waist contour -->
+  <path d="M 476.0 299.2
+           C 486.0 303.4 496.5 308.4 504.0 311.0
+           C 510.2 313.0 515.8 312.2 521.0 308.6
+           C 524.8 305.8 527.8 302.0 530.5 297.8
+           L 532.0 301.5
+           C 527.5 309.0 520.8 314.8 512.5 315.6
+           C 503.8 316.4 493.5 311.6 475.5 302.5 Z"
+        fill="url(#lb_waist_rim)" opacity="0.78"/>
+  <!-- High-cut V-shaped dark netrunner leotard bodysuit across lower front/belly (leaving side waist bare per official Trigger & Cosplay Guide turnaround!) -->
+  <path d="M 463.0 336.0
+           C 476.0 335.5 489.5 332.2 501.5 326.8
+           C 512.0 322.0 521.5 314.5 529.5 304.5
+           C 533.0 300.2 536.0 296.0 541.5 295.0
+           L 588.0 315.0
+           L 588.0 393.5
+           L 456.0 393.5
+           Z"
+        fill="url(#lb_bodysuit)"/>
+  <!-- Crisp anime cel border & subtle twilight blue highlight along high-cut leotard diagonal waist seam -->
+  <path d="M 463.5 336.0 C 476.5 335.4 489.5 332.2 501.5 326.8 C 512.0 322.0 521.5 314.5 529.5 304.5"
+        fill="none" stroke="#091444" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M 484.0 334.6 C 495.0 331.2 505.5 326.5 516.5 319.5"
+        fill="none" stroke="#18307a" stroke-width="0.95" stroke-linecap="round" opacity="0.72"/>
+  <!-- Subtle dark netrunner bodysuit panel seam along ribcage -->
+  <path d="M 505.0 327.0 C 513.5 336.0 521.5 347.5 528.5 360.5"
+        fill="none" stroke="#122362" stroke-width="0.95" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- ==================== 2. RECLINING THIGH, HIP & DARK NAVY TIGHTS ==================== -->
+  <g id="lb_thigh_hip">
+    <!-- Main dark navy thigh/hip silhouette (curving smoothly into slender waist behind David!) -->
+    <path d="M 338 359
+             C 348 358 357 353 372 338
+             C 387 322 401 309 417 300.5
+             C 433 294.5 451 293.5 468 296.0
+             C 480 298.4 491 303.6 502 310.8
+             L 504 391
+             C 468 391.5 415 391.5 357 391
+             C 348 391 343 376 338 359 Z"
+          fill="url(#lb_thigh_navy)"/>
+
+    <!-- Subtle internal dark shadow folds along lower thigh & back of knee -->
+    <path d="M 358 363 C 374 353 392 338 410 320 C 420 331 424 356 422 390 L 358 390 Z"
+          fill="#06154a" opacity="0.5"/>
+    <path d="M 357 372 C 365 376 374 382 378 390.5 L 357 390.5 Z"
+          fill="#030c34" opacity="0.6"/>
+    <path d="M 424 335 C 434 345 441 364 445 391 L 420 391 C 425 372 426 352 424 335 Z"
+          fill="#04103c" opacity="0.55"/>
+
+    <!-- Upper-left cobalt-blue hip side panel (terminates cleanly at flap's left dark contour x=453.5->451.5!) -->
+    <path d="M 417 311.5
+             C 428 306.5 441 302.6 453.5 301.8
+             C 453.2 307.2 452.5 312.8 451.5 317.8
+             C 441.5 318.2 428.5 316.2 417 311.5 Z"
+          fill="url(#lb_hip_blue_upper)"/>
+    <!-- Crisp lower hem contour of upper-left hip panel -->
+    <path d="M 417.5 311.8 C 428.5 316.2 441.2 318.0 451.5 317.8"
+          fill="none" stroke="#122870" stroke-width="0.95" stroke-linecap="round"/>
+
+    <!-- Small upper-right cobalt hip pocket between vertical flap (x=458.5..460.5) & black strap (x=464.5->460.5) -->
+    <path d="M 458.5 301.8
+             L 465.0 302.0
+             C 463.4 308.5 461.8 315.5 460.5 322.2
+             L 460.0 322.2
+             C 459.6 315.2 458.8 308.5 458.5 301.8 Z"
+          fill="#2d489c"/>
+
+    <!-- Vertical curved blue hip/pelvis flap (1:1 exact contour with ALL THREE prominent dark main lines!) -->
+    <path d="M 453.5 301.8
+             L 458.5 301.8
+             C 458.9 308.5 460.0 315.5 460.6 322.5
+             C 460.8 327.8 459.8 332.6 457.2 335.8
+             C 454.0 338.2 448.2 339.6 442.2 339.2
+             C 441.4 339.0 441.2 338.2 441.8 337.0
+             C 446.0 330.6 449.5 323.5 451.5 316.0
+             C 452.5 311.2 453.3 306.4 453.5 301.8 Z"
+          fill="url(#lb_hip_blue_vert)"/>
+    <!-- Inner left-fold deeper cobalt shadow plane inside vertical flap -->
+    <path d="M 451.5 316.0
+             C 449.5 323.5 446.0 330.6 441.8 337.0
+             C 441.4 338.0 442.0 338.6 443.5 338.4
+             C 447.6 334.2 451.4 328.4 454.5 321.5
+             L 453.4 320.2 Z"
+          fill="#153282" opacity="0.86"/>
+    <!-- MAIN LINE 1: Crisp left outer dark contour of vertical flap -->
+    <path d="M 453.5 301.8 C 453.3 307.2 452.4 313.5 450.8 319.5 C 448.8 325.8 445.8 331.8 441.8 337.4"
+          fill="none" stroke="#081850" stroke-width="1.25" stroke-linecap="round"/>
+    <!-- MAIN LINE 2: Crisp RIGHT outer dark contour of vertical flap (separating flap cleanly from right pocket & strap!) -->
+    <path d="M 458.5 301.8 C 458.9 308.5 460.0 315.5 460.6 322.5 C 460.8 327.6 459.8 332.5 457.2 335.6"
+          fill="none" stroke="#07154a" stroke-width="1.25" stroke-linecap="round"/>
+    <!-- MAIN LINE 3: Crisp internal diagonal cloth-fold crease inside lower-left of flap -->
+    <path d="M 454.5 321.2 C 451.8 326.8 448.2 332.2 443.8 337.2"
+          fill="none" stroke="#0b1f62" stroke-width="1.18" stroke-linecap="round"/>
+    <!-- Subtle bottom hem dark outline of vertical flap -->
+    <path d="M 442.2 339.0 C 448.0 339.4 453.8 338.2 457.2 335.6"
+          fill="none" stroke="#0a1c5a" stroke-width="1.0" stroke-linecap="round"/>
+
+    <!-- White high-waisted shorts right pelvis panel (exact visible pixels x=465..489, y=302..335; crisp diagonal waistband hem into bare waist!) -->
+    <path d="M 465.5 301.8
+             C 475.5 302.8 484.0 304.8 490.2 307.6
+             C 489.6 314.8 487.8 321.0 484.5 326.0
+             C 478.2 330.2 470.8 333.5 463.2 336.0
+             L 465.5 301.8 Z"
+          fill="url(#lb_hip_blue_right)"/>
+    <!-- Crisp dark anime cel outline separating white shorts waistband cleanly from bare right waist skin -->
+    <path d="M 490.2 307.6 C 489.6 314.8 487.8 321.0 484.5 326.0 C 478.2 330.2 470.8 333.5 464.0 335.8"
+          fill="none" stroke="#09164c" stroke-width="1.05" stroke-linecap="round"/>
+    <!-- Subtle inner shorts pocket/hem stitch parallel to the right shorts edge -->
+    <path d="M 485.8 306.8 C 485.2 313.5 483.6 319.4 480.6 324.4"
+          fill="none" stroke="#1b337d" stroke-width="0.85" stroke-linecap="round" opacity="0.70"/>
+
+    <!-- Sleek cobalt-blue crescent wedge at lower hip next to David's shoulder -->
+    <path d="M 437.8 349.8 C 442.8 354.5 448.8 358.2 454.2 360.2 L 444.2 364.2 C 441.2 360.2 439.2 355.5 437.8 349.8 Z" fill="#244aa0"/>
+    <path d="M 437.8 349.8 C 440.5 354.8 443.0 359.5 444.2 364.2 L 441.5 360.5 Z" fill="#14327a"/>
+
+    <!-- Flowing periwinkle-lavender leg stripe (sub-pixel exact contour) -->
+    <path d="M 346 359
+             C 351 358.8 356 356 362 349.5
+             C 374 336.5 388 321 403.5 310
+             L 413 317
+             C 397 329.5 381 344 365 357.5
+             C 358 362.5 351 363.2 346 361.2 Z"
+          fill="url(#lb_leg_stripe)"/>
+    <!-- Narrow lilac-lavender transition band between seam & bright orchid crest -->
+    <path d="M 403.5 310 L 409.5 306.5 L 419 312.5 L 413 317 Z"
+          fill="#767ad4"/>
+    <!-- Diagonal purple-blue suit seam crossing the lavender leg stripe -->
+    <path d="M 403 310.2 L 413.5 317" fill="none" stroke="#36418e" stroke-width="1.3" stroke-linecap="round"/>
+
+    <!-- ONE SINGLE CONTINUOUS luminous orchid-pink hip crest curving & tapering seamlessly from bare hip into slender bare waist! -->
+    <path d="M 409.5 306.5
+             C 419 299.5 434 295.0 452 294.2
+             C 461 294.0 470.0 295.4 479.5 298.8
+             C 489.0 302.2 498.5 306.6 506.5 309.5
+             L 504.5 311.6
+             C 492.0 307.2 480.0 303.6 465.6 302.2
+             C 455.0 301.4 442.0 302.5 429.0 307.6
+             C 424.0 309.6 420.5 311.4 418.5 312.5 Z"
+          fill="url(#lb_hip_orchid)"/>
+    <!-- Subtle luminous top-edge sheen along pale hip band (fading smoothly toward waist) -->
+    <path d="M 412 305.2 C 422 298.8 436 295.2 453 294.6 C 460 294.4 466.5 295.4 472.5 297.2"
+          fill="none" stroke="#faeaff" stroke-width="0.95" stroke-linecap="round" opacity="0.78"/>
+    <!-- Crisp slightly-curved ice-white/cyan buckle band on hip crest connecting cleanly into flap -->
+    <path d="M 451.6 294.3 C 452.5 296.8 453.2 299.2 453.5 301.8 L 458.5 301.8 L 458.2 294.5 Z"
+          fill="#e2f4ff"/>
+    <path d="M 453.2 294.5 C 453.9 296.8 454.4 299.2 454.6 301.6 L 457.5 301.6 L 457.3 294.6 Z"
+          fill="#f2fbff" opacity="0.88"/>
+    <path d="M 451.6 294.3 C 452.5 296.8 453.2 299.2 453.5 301.8"
+          fill="none" stroke="#424a84" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M 458.2 294.5 L 458.5 301.8"
+          fill="none" stroke="#424a84" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M 453.5 301.8 L 458.5 301.8"
+          fill="none" stroke="#1b347a" stroke-width="0.95" stroke-linecap="round"/>
+    <!-- Subtle outer dark outline along top of leg, hip & curving into slim waist -->
+    <path d="M 347 359 C 353 358 359 353.5 372 339 C 388 321.5 402 309.5 418 300.5 C 433 295 451 293.8 468 296.0 C 480 298.4 491 303.6 502 310.8"
+          fill="none" stroke="#081344" stroke-width="0.8" opacity="0.6"/>
+
+    <!-- Hanging black netrunner harness strap (exact slant hugging flap right contour + authentic lower buckle step!) -->
+    <path d="M 464.8 302.6
+             L 471.8 303.5
+             C 469.2 319.5 465.8 337.0 461.8 354.5
+             C 460.8 358.5 458.8 361.0 455.8 361.0
+             C 453.4 361.0 452.4 358.0 453.0 354.0
+             L 454.8 342.5
+             L 455.8 334.2
+             L 457.8 333.5
+             C 460.0 323.2 462.4 312.8 464.8 302.6 Z"
+          fill="url(#lb_strap_grad)"/>
+    <!-- Subtle indigo rim along left edge of hanging strap -->
+    <path d="M 464.8 303.0 C 462.2 313.2 460.0 323.2 457.8 333.5"
+          fill="none" stroke="#111d52" stroke-width="0.85" opacity="0.72"/>
+  </g>
+
+  <!-- ==================== 3. BLACK CYBER-BOOTS (BACK BOOT + FRONT BOOT) ==================== -->
+  <g id="lb_boots">
+    <!-- Back boot (peeking slightly above front boot from x=214..347) -->
+    <path d="M 214 364.5
+             C 218 360.8 225 360.5 232 362.5
+             C 242 357.5 251 354 261 355.5
+             C 267 356.5 271 359.5 278 358.5
+             C 292 354.5 307 351 322 350.5
+             C 332 350.5 340 352.5 347 356.5
+             L 342 365.5 L 222 372 Z"
+          fill="url(#lb_boot_back)"/>
+    <!-- Back boot subtle glossy highlight on rounded bump -->
+    <path d="M 244 359 C 250 356 258 356 264 359 C 258 361.8 249 362.2 244 359 Z"
+          fill="#223572" opacity="0.6"/>
+    <!-- Pale rim glint on back boot toe -->
+    <path d="M 214.5 364 C 217.5 361.8 221 361.2 224 362.2"
+          fill="none" stroke="#485894" stroke-width="1.05" stroke-linecap="round" opacity="0.75"/>
+
+    <!-- Two crisp small cyan metallic/city reflections along top boot contour -->
+    <ellipse cx="239.2" cy="359.6" rx="3.5" ry="1.5" fill="url(#lb_boot_cyan1)"/>
+    <ellipse cx="239.5" cy="359.6" rx="1.8" ry="0.85" fill="#88d8ff" opacity="0.92"/>
+    <ellipse cx="279" cy="358.2" rx="3" ry="1.25" fill="url(#lb_boot_cyan2)"/>
+    <ellipse cx="279" cy="358.2" rx="1.4" ry="0.7" fill="#70cdf5" opacity="0.88"/>
+
+    <!-- Front cyber-boot main silhouette (exact toe left edge x=178 at y=396..400, x=184 at y=384) -->
+    <path d="M 178 397
+             C 178 391 182.5 383.5 192.5 375
+             C 202.5 368.5 215.5 364 226.5 364.8
+             C 231.5 365.2 235.5 367.5 242.5 367.5
+             C 261.5 365.5 284 360.5 306 355.5
+             C 319 352.8 332 354.5 345 360.5
+             C 349 365.5 352 374.5 358 380.5
+             C 361 384.5 362 391 359 396
+             C 356 398.5 347 398.5 337 396.5
+             C 317 392.5 295 388.5 273 387
+             C 254 386 238 388.5 221 394.5
+             C 209 398.5 199 403.5 190 404.5
+             C 182.5 405 178 401.5 178 397 Z"
+          fill="url(#lb_boot_main)"/>
+
+    <!-- Boot toe box subtle specular ridge -->
+    <path d="M 192 398 C 194 390 200 383 209 377.5 C 214 374.5 218.5 373.5 222.5 373.5"
+          fill="none" stroke="#0b184a" stroke-width="1.45" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 185 397.5 C 187 389 194 381.5 203 376"
+          fill="none" stroke="#081440" stroke-width="0.95" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Magenta-violet specular glint on front boot instep -->
+    <path d="M 232.5 369.5 Q 238 364.5 245.5 366.5 Q 247 369 241.5 371.2 Q 235.5 371.4 232.5 369.5 Z"
+          fill="url(#lb_boot_pink)"/>
+    <path d="M 234.5 369 Q 239 366 244 367.2 Q 244.5 369 240.5 370.2 Q 236.5 370.2 234.5 369 Z"
+          fill="#7a4287" opacity="0.68"/>
+
+    <!-- Two diagonal navy-blue armor grooves/highlights on shin -->
+    <path d="M 271.5 377.5 L 284 367.2 L 287.2 369 L 274.8 379.2 Z" fill="#0d1754" opacity="0.82"/>
+    <path d="M 288 377.5 L 300 367.2 L 303.2 369 L 291.2 379.2 Z" fill="#101b5d" opacity="0.82"/>
+
+    <!-- Sculpted knee/upper-boot dark-cobalt bevel below lavender knee patch -->
+    <path d="M 308 358 C 317 356.2 327 357 335 360.5 C 331 364.5 320 365.2 312.5 362.5 Z"
+          fill="#0a1852"/>
+
+    <!-- Bright periwinkle-lavender knee patch on top of boot (sub-pixel exact y=352..358) -->
+    <path d="M 312.5 355.5
+             L 317 352
+             L 329.5 352.2
+             L 337.5 355.2
+             L 333 359
+             C 325.5 356.8 318.8 355.8 312.5 355.5 Z"
+          fill="url(#lb_boot_knee_hi)"/>
+    <!-- Crisp seam under knee patch -->
+    <path d="M 312.5 355.5 C 319.5 356 326 357.2 333.5 359"
+          fill="none" stroke="#081448" stroke-width="0.95"/>
+
+    <!-- Sculpted calf/heel armor facet panel (x=322..354, y=376..395) -->
+    <path d="M 322 390
+             C 327 384 334 378 340 375.8
+             L 350.5 378.2
+             C 353.5 383 354.5 389 353.5 393.5
+             C 345.5 395.5 334 393.5 322 390 Z"
+          fill="url(#lb_boot_calf_panel)"/>
+    <!-- Subtle inner highlight & armor outline on calf facet -->
+    <path d="M 322 390 C 327 384 334 378 340 375.8 L 350.5 378.2 C 353.5 383 354.5 389 353.5 393.5"
+          fill="none" stroke="#030928" stroke-width="1.05" opacity="0.8"/>
+    <path d="M 326 389 C 331 384 336 380 341 378"
+          fill="none" stroke="#13236b" stroke-width="1" opacity="0.65"/>
+
+    <!-- Subtle boot top rim highlight along shin -->
+    <path d="M 248 367.5 C 270 364.5 292 358.5 310 355"
+          fill="none" stroke="#162b72" stroke-width="1.05" opacity="0.72"/>
+    <!-- Subtle luminous icy-cyan bounce reflection from windowsill along underside of boot sole/arch -->
+    <path d="M 218 394.0 C 242 387.5 272 385.5 304 388.5 C 322 390.5 338 393.5 352 395.5"
+          fill="none" stroke="#285cae" stroke-width="1.3" stroke-linecap="round" opacity="0.46"/>
+    <!-- Crisp toe-cap & ankle armor seam details -->
+    <path d="M 205 375.5 C 212 378.5 218 384.0 222 392.0"
+          fill="none" stroke="#0c1b54" stroke-width="1.0" stroke-linecap="round" opacity="0.72"/>
+    <path d="M 255 367.0 C 258 373.5 262 379.5 266 385.0"
+          fill="none" stroke="#0d1c58" stroke-width="1.0" stroke-linecap="round" opacity="0.68"/>
+  </g>
+
+  <!-- ==================== 4. BODYSUIT TORSO, RIGHT SHOULDER & CROPPED JACKET ==================== -->
+  <g id="lb_torso_jacket">
+    <!-- Subtle shadowed neck base (smoothly tucked behind Lucy's chin/hair) -->
+    <path d="M 554 313 Q 564 316 575 311 L 575 325 Q 564 328 554 322 Z"
+          fill="#102158"/>
+
+    <!-- Black sleeveless bodysuit chest/torso -->
+    <path d="M 547 313
+             C 555 319 565 322 575 318
+             L 592 312
+             L 598 346
+             L 585 393.5
+             L 546 393.5 Z"
+          fill="url(#lb_bodysuit)"/>
+    <!-- Subtle inner bodysuit seam / collarbone contour -->
+    <path d="M 571 334 L 579 348.5 L 594 344.5"
+          fill="none" stroke="#0c1b52" stroke-width="1.15" opacity="0.8"/>
+
+    <!-- Bare right shoulder & upper arm (sub-pixel exact contour) -->
+    <path d="M 597 298.5
+             C 604 297.5 610.5 298.8 615.2 303.2
+             C 619.8 308.5 620.8 317.5 620.6 327.5
+             L 619.8 338
+             C 611.5 339.5 603.5 341 596 342
+             L 595 335
+             C 591.8 330 589 325 589 320.5
+             C 589 313.5 592 305.5 597 298.5 Z"
+          fill="url(#lb_arm_skin)"/>
+
+    <!-- Cool-cyan hair bounce reflection on upper shoulder -->
+    <path d="M 597 298.8 C 603 297.5 609.5 298.5 613.5 301.8 C 608.5 303.5 602 303.5 596 304.5 Z"
+          fill="#5685d0" opacity="0.38"/>
+
+    <!-- Left deltoid / inner bicep shadow plane -->
+    <path d="M 597.5 299
+             C 592 306 589 313.5 589 320.5
+             C 589.2 325.5 592 330.5 595.2 335.5
+             L 596 341.8
+             L 597.8 341.5
+             C 595.8 332.5 594 326 593.5 319.5
+             C 593.5 313 596 306 599.8 299.8 Z"
+          fill="#27438e" opacity="0.7"/>
+
+    <!-- Crisp anime shoulder/arm anatomy lines -->
+    <path d="M 597.8 304.5 C 593.5 310 591.5 315.5 592 321 C 593 326 595 331 595.8 338"
+          fill="none" stroke="#122462" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M 595.2 308 C 591.5 313 589.8 317.5 589.8 321.5"
+          fill="none" stroke="#0d1c52" stroke-width="0.95" stroke-linecap="round"/>
+
+    <!-- Bright pale ice-cyan / white rim light along outer right shoulder & arm -->
+    <path d="M 607.5 298.2
+             C 612 299.8 616 303.5 618.8 309
+             C 620.5 314 621 321 620.4 338
+             L 618.8 338
+             C 619.3 322 618.8 315 617.1 310
+             C 614.8 305 611 301.2 606.5 299.5 Z"
+          fill="url(#lb_arm_rim)"/>
+    <!-- Crisp bright top-shoulder rim highlight core -->
+    <path d="M 609 298.8 C 613 300.6 616.5 304.2 618.6 309"
+          fill="none" stroke="#ecf3ff" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Bright lower-cuff rim glint -->
+    <path d="M 619.5 331.5 L 619.3 337.5"
+          fill="none" stroke="#c5d2f2" stroke-width="1.3" stroke-linecap="round"/>
+
+    <!-- Dark navy-black jacket collar / off-shoulder sleeve band -->
+    <path d="M 573 346
+             C 581 344.5 589 343.2 596 342
+             C 605.5 340.5 614 338.8 620.5 337.5
+             C 624 335.5 628 335.8 634 337.5
+             C 639 339 642.5 340.5 644.5 343
+             C 646 345 645.5 348.5 643.5 351
+             L 637.5 352.5
+             C 635.5 349 633 347.5 628 348
+             C 616 350 600 352.5 588 354
+             L 577 359
+             L 572 353 Z"
+          fill="url(#lb_jacket_collar)"/>
+    <!-- Subtle lighter collar flare behind right shoulder -->
+    <path d="M 620.5 337.5 C 625 335.8 630 336.2 636 338.5 C 640 340 644 342.5 644.5 347.5 L 638 350.5 C 635.5 346.5 631 345 622 345 Z"
+          fill="#081945" opacity="0.8"/>
+    <!-- Crisp dark band lower rim seam -->
+    <path d="M 577.5 358.5 C 585 354 598 352.5 615 350.5 C 625 349 631 347.5 636 349"
+          fill="none" stroke="#020720" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Sculpted crumpled cobalt-blue cropped jacket resting on the windowsill -->
+    <!-- Smooth darkened overlap tucking 5px behind David's right sleeve for 3D parallax -->
+    <path d="M 573 360 L 580 358 L 585 393.5 L 575 393.5 Z" fill="url(#lb_jacket_overlap)"/>
+
+    <!-- Main crumpled cobalt-blue jacket silhouette (sub-pixel exact measurements!) -->
+    <path d="M 578 359
+             C 582 356.5 586 354 594 353
+             C 605 352 617 350.5 627 348.2
+             C 632 347.2 635.5 347.5 637.8 350.2
+             C 638.5 352.2 636 355.5 633.2 358.8
+             C 631.8 361 631.5 363.8 631.8 366.5
+             C 630.2 368 629.5 369 630.5 370.5
+             C 632.2 372.5 633.8 375 632.2 377.5
+             C 630.2 379.5 628 381 627.2 384.5
+             C 626.8 387.5 626.5 391 625.2 393.8
+             L 585 393.6
+             C 582.5 388 581 380 579.8 372
+             C 578.8 366 578 362 578 359 Z"
+          fill="url(#lb_jacket_blue)"/>
+
+    <!-- Subtle left draped fold shadow plane -->
+    <path d="M 578 359 L 584.5 356 L 585.5 373 L 588.5 373 L 588 393.6 L 585 393.6 C 582 386 580 372 578 359 Z"
+          fill="#193d95" opacity="0.5"/>
+
+    <!-- Subtle lower-left corner shadow fold -->
+    <path d="M 581.5 385.5 C 584 388.5 586.5 391.2 589 393.6 L 585 393.6 Z"
+          fill="#133180" opacity="0.65"/>
+
+    <!-- Subtle diagonal sleeve crease shade -->
+    <path d="M 593.5 369 L 600 372.5 L 610 381 L 619.5 389.5 L 617.2 391 L 607 382 L 598 373.5 L 592.5 370.5 Z"
+          fill="#17388c" opacity="0.54"/>
+    <!-- Crisp upper-sleeve cyan-blue fold ridge highlights (adds 3D anime cloth volume!) -->
+    <path d="M 596.0 355.0 C 606.0 353.8 618.0 352.0 629.5 350.0 C 632.0 351.2 630.0 354.5 625.0 356.5 C 614.0 358.5 603.0 359.5 595.5 358.5 Z"
+          fill="#4a74c8" opacity="0.34"/>
+    <path d="M 601.5 370.5 C 609.0 374.5 617.5 379.5 624.5 385.0 C 623.0 386.8 619.5 386.5 615.0 383.2 C 608.5 378.5 603.0 374.2 599.5 371.5 Z"
+          fill="#4670c2" opacity="0.32"/>
+
+    <!-- Crisp Studio Trigger jacket fold linework (sub-pixel exact!) -->
+    <path d="M 584.5 356.5 L 584.5 371 L 585.8 373.2 L 589.2 373.2 L 593.8 369 L 600 372.5 L 609.8 380.8 L 619.5 389.8"
+          fill="none" stroke="#092068" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 580.5 374.2 L 585.8 373.5"
+          fill="none" stroke="#092169" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M 589.5 357.5 C 593.5 360.8 597 363 600.8 365"
+          fill="none" stroke="#0b246e" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 596.5 363.8 L 596.2 368.5"
+          fill="none" stroke="#0d2874" stroke-width="0.95" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 612 358.5 C 618 361.2 624 363.2 629.5 365"
+          fill="none" stroke="#0b256e" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M 581.8 386.5 C 584 389.2 586 391.5 588 393.5"
+          fill="none" stroke="#092166" stroke-width="1.1" stroke-linecap="round"/>
+    <path d="M 616 386.2 L 623 393.4"
+          fill="none" stroke="#0c256e" stroke-width="1.05" stroke-linecap="round"/>
+
+    <!-- Crisp dark outline along right crumpled edge & bottom windowsill contact -->
+    <path d="M 627 348.2 C 632 347.2 635.5 347.5 637.8 350.2 C 638.5 352.2 636 355.5 633.2 358.8 C 631.8 361 631.5 363.8 631.8 366.5 C 630.2 368 629.5 369 630.5 370.5 C 632.2 372.5 633.8 375 632.2 377.5 C 630.2 379.5 628 381 627.2 384.5 C 626.8 387.5 626.5 391 625.2 393.8 L 585 393.6"
+          fill="none" stroke="#061952" stroke-width="1.1" stroke-linejoin="round"/>
+  </g>
+
+</g>
+<!-- CONTENT_END -->

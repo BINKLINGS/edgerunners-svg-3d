@@ -1,0 +1,688 @@
+<!-- DEFS_START -->
+<defs>
+  <!-- Window Frame Gradients & Glows (exact bright ice-cyan luminance, crisp Trigger edges!) -->
+  <linearGradient id="rp_win_frame_grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#58d2ff"/>
+    <stop offset="16%" stop-color="#7af8ff"/>
+    <stop offset="45%" stop-color="#8bfefe"/>
+    <stop offset="85%" stop-color="#90feff"/>
+    <stop offset="100%" stop-color="#7ef2fc"/>
+  </linearGradient>
+  <linearGradient id="rp_sill_top" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#88ffff"/>
+    <stop offset="34%" stop-color="#86fcff"/>
+    <stop offset="44%" stop-color="#74eef6"/>
+    <stop offset="56%" stop-color="#9effff"/>
+    <stop offset="84%" stop-color="#98ffff"/>
+    <stop offset="100%" stop-color="#64cef8"/>
+  </linearGradient>
+  <linearGradient id="rp_sill_bevel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6ad4f9"/>
+    <stop offset="38%" stop-color="#306ec4"/>
+    <stop offset="78%" stop-color="#14388c"/>
+    <stop offset="100%" stop-color="#061448"/>
+  </linearGradient>
+  <linearGradient id="rp_mat_grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0b2644"/>
+    <stop offset="40%" stop-color="#102f4d"/>
+    <stop offset="82%" stop-color="#0d2946"/>
+    <stop offset="100%" stop-color="#03102c"/>
+  </linearGradient>
+  <filter id="rp_win_bloom" x="-5%" y="-5%" width="110%" height="110%">
+    <feGaussianBlur stdDeviation="1.8" result="b"/>
+    <feMerge>
+      <feMergeNode in="b"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <filter id="rp_soft_blur" x="-15%" y="-15%" width="130%" height="130%">
+    <feGaussianBlur stdDeviation="1.4"/>
+  </filter>
+  <filter id="rp_med_blur" x="-15%" y="-15%" width="130%" height="130%">
+    <feGaussianBlur stdDeviation="0.8"/>
+  </filter>
+  <filter id="rp_micro_blur" x="-15%" y="-15%" width="130%" height="130%">
+    <feGaussianBlur stdDeviation="0.45"/>
+  </filter>
+  <filter id="rp_led_glow" x="-40%" y="-80%" width="180%" height="260%">
+    <feGaussianBlur stdDeviation="2.0" result="g1"/>
+    <feGaussianBlur stdDeviation="0.7" result="g2"/>
+    <feMerge>
+      <feMergeNode in="g1"/>
+      <feMergeNode in="g2"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+
+  <!-- Pillow Gradients & ClipPaths (matched to original painterly cyan-to-cobalt volume & organic folds!) -->
+  <filter id="rp_pillow_blur" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="2.6"/>
+  </filter>
+  <filter id="rp_pillow_midblur" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="1.5"/>
+  </filter>
+  <clipPath id="rp_pillow_front_clip">
+    <path d="M729,380 C738,354 758,327 785,310 C802,300 818,296 832,298 C840,299 846,300 856,299 C872,297 890,298 905,303 C903,318 886,343 861,365 C838,384 812,398 796,401 C788,402 768,396 749,389 C737,385 729,383 729,380 Z"/>
+  </clipPath>
+  <clipPath id="rp_pillow_back_clip">
+    <path d="M844,344 C874,339 906,343 936,352 C950,357 961,362 963,366 C963,370 951,379 933,389 C910,400 878,406 848,405 C824,404 806,396 799,389 L844,344 Z"/>
+  </clipPath>
+  <linearGradient id="rp_pf_base" x1="0.06" y1="0.62" x2="0.88" y2="0.24">
+    <stop offset="0%" stop-color="#58f5ff"/>
+    <stop offset="36%" stop-color="#4aeaff"/>
+    <stop offset="56%" stop-color="#34c8fa"/>
+    <stop offset="76%" stop-color="#1e7ce0"/>
+    <stop offset="100%" stop-color="#0f4ab6"/>
+  </linearGradient>
+  <linearGradient id="rp_pf_top_roll" x1="0.16" y1="0.06" x2="0.78" y2="0.88">
+    <stop offset="0%" stop-color="#48dcff"/>
+    <stop offset="32%" stop-color="#2894ea"/>
+    <stop offset="70%" stop-color="#1458be"/>
+    <stop offset="100%" stop-color="#0b3a94"/>
+  </linearGradient>
+  <linearGradient id="rp_pf_shadow_plane" x1="0.92" y1="0.06" x2="0.20" y2="0.95">
+    <stop offset="0%" stop-color="#1d60c6"/>
+    <stop offset="36%" stop-color="#1244a4"/>
+    <stop offset="72%" stop-color="#0b2f84"/>
+    <stop offset="100%" stop-color="#082068"/>
+  </linearGradient>
+  <linearGradient id="rp_pf_pinch_shadow" x1="0.76" y1="0.08" x2="0.16" y2="0.94">
+    <stop offset="0%" stop-color="#1f70d4" stop-opacity="0.45"/>
+    <stop offset="38%" stop-color="#124eb4" stop-opacity="0.88"/>
+    <stop offset="78%" stop-color="#0c3794" stop-opacity="0.96"/>
+    <stop offset="100%" stop-color="#082774"/>
+  </linearGradient>
+  <linearGradient id="rp_pf_ridge_hi" x1="0.94" y1="0.04" x2="0.06" y2="0.96">
+    <stop offset="0%" stop-color="#60d6ff" stop-opacity="0.86"/>
+    <stop offset="45%" stop-color="#36a8fa" stop-opacity="0.88"/>
+    <stop offset="80%" stop-color="#268ce8" stop-opacity="0.86"/>
+    <stop offset="100%" stop-color="#42c8fa" stop-opacity="0.82"/>
+  </linearGradient>
+  <linearGradient id="rp_pb_base" x1="0.90" y1="0.22" x2="0.24" y2="0.94">
+    <stop offset="0%" stop-color="#267ae0"/>
+    <stop offset="34%" stop-color="#1245a4"/>
+    <stop offset="68%" stop-color="#092876"/>
+    <stop offset="100%" stop-color="#061956"/>
+  </linearGradient>
+  <linearGradient id="rp_pb_hi" x1="0.96" y1="0.34" x2="0.14" y2="0.76">
+    <stop offset="0%" stop-color="#6ee4ff"/>
+    <stop offset="28%" stop-color="#34a2f4"/>
+    <stop offset="64%" stop-color="#1558bc"/>
+    <stop offset="100%" stop-color="#0a2e82" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="rp_pillow_cast_l" x1="0" y1="0" x2="1" y2="0.4">
+    <stop offset="0%" stop-color="#46b6ec" stop-opacity="0.58"/>
+    <stop offset="52%" stop-color="#2262a8" stop-opacity="0.78"/>
+    <stop offset="100%" stop-color="#0a1e4c" stop-opacity="0.88"/>
+  </linearGradient>
+  <linearGradient id="rp_pillow_cast_r" x1="0" y1="0.5" x2="1" y2="0.5">
+    <stop offset="0%" stop-color="#071842" stop-opacity="0.88"/>
+    <stop offset="68%" stop-color="#183254" stop-opacity="0.82"/>
+    <stop offset="100%" stop-color="#2a4f78" stop-opacity="0.12"/>
+  </linearGradient>
+
+  <!-- Sofa & Armrest Gradients -->
+  <linearGradient id="rp_sofa_back_body" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#030838"/>
+    <stop offset="28%" stop-color="#020b40"/>
+    <stop offset="72%" stop-color="#011250"/>
+    <stop offset="94%" stop-color="#011558"/>
+    <stop offset="100%" stop-color="#010935"/>
+  </linearGradient>
+  <linearGradient id="rp_lip_bright" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1a4aa4"/>
+    <stop offset="16%" stop-color="#6cc2ff"/>
+    <stop offset="34%" stop-color="#58aefb"/>
+    <stop offset="56%" stop-color="#1a54c2"/>
+    <stop offset="78%" stop-color="#051866"/>
+    <stop offset="100%" stop-color="#02083a" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="rp_lip_dim" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#061442"/>
+    <stop offset="20%" stop-color="#2c4e9e"/>
+    <stop offset="44%" stop-color="#203c8c"/>
+    <stop offset="70%" stop-color="#091d68"/>
+    <stop offset="100%" stop-color="#02083a" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="rp_lip_mid" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#143a8c"/>
+    <stop offset="20%" stop-color="#4e98f0"/>
+    <stop offset="42%" stop-color="#2c6cd6"/>
+    <stop offset="68%" stop-color="#0b2478"/>
+    <stop offset="100%" stop-color="#02083a" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="rp_seat_grad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#020e44"/>
+    <stop offset="10%" stop-color="#061d68"/>
+    <stop offset="22%" stop-color="#244ea8"/>
+    <stop offset="34%" stop-color="#4e8ce6"/>
+    <stop offset="44%" stop-color="#68baff"/>
+    <stop offset="53%" stop-color="#66b6ff"/>
+    <stop offset="61%" stop-color="#2e64cc"/>
+    <stop offset="71%" stop-color="#0c288c"/>
+    <stop offset="84%" stop-color="#02145e"/>
+    <stop offset="100%" stop-color="#000a36"/>
+  </linearGradient>
+  <linearGradient id="rp_seat_sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#58a8ff" stop-opacity="0"/>
+    <stop offset="48%" stop-color="#7cd4ff" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#58a8ff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="rp_arm_top_l" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0%" stop-color="#84ecfa"/>
+    <stop offset="45%" stop-color="#9cf8fb"/>
+    <stop offset="88%" stop-color="#90f2fa"/>
+    <stop offset="100%" stop-color="#60b8ee"/>
+  </linearGradient>
+  <linearGradient id="rp_arm_top_r" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#5090ce"/>
+    <stop offset="26%" stop-color="#82e0fa"/>
+    <stop offset="62%" stop-color="#68c4f8"/>
+    <stop offset="100%" stop-color="#489ee8"/>
+  </linearGradient>
+  <linearGradient id="rp_arm_inner_l" x1="0" y1="0" x2="1" y2="0.85">
+    <stop offset="0%" stop-color="#4a90f4"/>
+    <stop offset="55%" stop-color="#3a7be6"/>
+    <stop offset="100%" stop-color="#2c64d2"/>
+  </linearGradient>
+  <linearGradient id="rp_arm_inner_r" x1="1" y1="0" x2="0" y2="0.85">
+    <stop offset="0%" stop-color="#488cf2"/>
+    <stop offset="55%" stop-color="#3878e4"/>
+    <stop offset="100%" stop-color="#2b64d0"/>
+  </linearGradient>
+  <linearGradient id="rp_arm_front_l" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#031b5e"/>
+    <stop offset="45%" stop-color="#143a98"/>
+    <stop offset="85%" stop-color="#0b287c"/>
+    <stop offset="100%" stop-color="#03134c"/>
+  </linearGradient>
+  <linearGradient id="rp_arm_front_r" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#021754"/>
+    <stop offset="48%" stop-color="#0f3188"/>
+    <stop offset="85%" stop-color="#08216c"/>
+    <stop offset="100%" stop-color="#021044"/>
+  </linearGradient>
+  <linearGradient id="rp_arm_recess" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#12389a"/>
+    <stop offset="40%" stop-color="#082274"/>
+    <stop offset="100%" stop-color="#03114a"/>
+  </linearGradient>
+
+  <!-- Props Gradients -->
+  <!-- Right Beer Bottle (exact match x=973..1001.5, y=309..416) -->
+  <clipPath id="rp_rbot_clip">
+    <path d="M982.5,309 L991,309 L991.6,341 C992,347 1001.5,353 1001.5,363 L1001.5,412 C1001.5,415 994.5,417 987,417 C979.5,417 973,415 973,412 L973,363 C973,353 981.5,347 981.8,341 Z"/>
+  </clipPath>
+  <linearGradient id="rp_rbot_foil" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#cceeff"/>
+    <stop offset="32%" stop-color="#b2d6f4"/>
+    <stop offset="72%" stop-color="#8b99d6"/>
+    <stop offset="100%" stop-color="#7684c4"/>
+  </linearGradient>
+  <linearGradient id="rp_rbot_glass" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#82d4ff"/>
+    <stop offset="22%" stop-color="#60aef0"/>
+    <stop offset="46%" stop-color="#3250a6"/>
+    <stop offset="78%" stop-color="#1e2d7a"/>
+    <stop offset="93%" stop-color="#344a9c"/>
+    <stop offset="100%" stop-color="#5e82d0"/>
+  </linearGradient>
+  <linearGradient id="rp_rbot_label_bg" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#586488"/>
+    <stop offset="32%" stop-color="#3a426c"/>
+    <stop offset="72%" stop-color="#2e3560"/>
+    <stop offset="92%" stop-color="#4c5484"/>
+    <stop offset="100%" stop-color="#606c9e"/>
+  </linearGradient>
+  <linearGradient id="rp_rbot_gold_hdr" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#a8b4a0"/>
+    <stop offset="22%" stop-color="#dcd686"/>
+    <stop offset="68%" stop-color="#b8b074"/>
+    <stop offset="100%" stop-color="#4e5676"/>
+  </linearGradient>
+  <linearGradient id="rp_rbot_gold" x1="0.06" y1="0.16" x2="0.94" y2="0.82">
+    <stop offset="0%" stop-color="#f6f1aa"/>
+    <stop offset="34%" stop-color="#dcd088"/>
+    <stop offset="66%" stop-color="#968056"/>
+    <stop offset="100%" stop-color="#403226"/>
+  </linearGradient>
+  <linearGradient id="rp_rcan_body" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#183848"/>
+    <stop offset="12%" stop-color="#122b3a"/>
+    <stop offset="50%" stop-color="#183a48"/>
+    <stop offset="84%" stop-color="#264860"/>
+    <stop offset="100%" stop-color="#12243a"/>
+  </linearGradient>
+
+  <!-- Bottom-Left Glass Bottle (exact height y=476..608 for vertical parallax safety!) -->
+  <clipPath id="rp_blbot_clip">
+    <path d="M323.5,476 L335.5,476 C337.2,476 337.2,479.5 336.4,481.5 L336.4,484.5 C337.4,485.8 337.4,487.8 335.6,488.8 L338.2,518 C338.8,523.5 347.5,531 347.5,544 L347.5,608 L311.5,608 L311.5,544 C311.5,531 321.2,523.5 321.8,518 L323.4,488.8 C321.6,487.8 321.6,485.8 322.6,484.5 L322.6,481.5 C321.8,479.5 321.8,476 323.5,476 Z"/>
+  </clipPath>
+  <linearGradient id="rp_blbot_glass" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#505cbe"/>
+    <stop offset="16%" stop-color="#2e3a96"/>
+    <stop offset="44%" stop-color="#182472"/>
+    <stop offset="72%" stop-color="#26409c"/>
+    <stop offset="86%" stop-color="#66bafa"/>
+    <stop offset="94%" stop-color="#a6f0ff"/>
+    <stop offset="100%" stop-color="#3c7cd4"/>
+  </linearGradient>
+  <linearGradient id="rp_blbot_spec" x1="0" y1="0" x2="1" y2="0.32">
+    <stop offset="0%" stop-color="#489ef0" stop-opacity="0"/>
+    <stop offset="44%" stop-color="#7cdfff" stop-opacity="0.68"/>
+    <stop offset="78%" stop-color="#d4fcff" stop-opacity="0.88"/>
+    <stop offset="100%" stop-color="#66c8ff" stop-opacity="0.62"/>
+  </linearGradient>
+
+  <!-- Bottom-Left Green Soda Can -->
+  <linearGradient id="rp_blcan_body" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4c4a7a"/>
+    <stop offset="15%" stop-color="#202842"/>
+    <stop offset="38%" stop-color="#172e28"/>
+    <stop offset="60%" stop-color="#4a7c3e"/>
+    <stop offset="78%" stop-color="#78ae56"/>
+    <stop offset="89%" stop-color="#5a8c44"/>
+    <stop offset="96%" stop-color="#244230"/>
+    <stop offset="100%" stop-color="#142030"/>
+  </linearGradient>
+  <linearGradient id="rp_blcan_rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#4e86d8"/>
+    <stop offset="42%" stop-color="#78c2fa"/>
+    <stop offset="76%" stop-color="#b4e8ff"/>
+    <stop offset="100%" stop-color="#4478c8"/>
+  </linearGradient>
+</defs>
+<!-- DEFS_END -->
+<!-- CONTENT_START -->
+<g id="part-window-frame">
+  <!-- Crisp subtle inner cyan atmospheric bloom around panoramic opening -->
+  <path d="M19,-10 C15,4 14,14 14,26 L14,344 C14,366 26,381 48,381 L946,381 C968,381 981,366 981,344 L981,26 C981,14 979,4 974,-10"
+        fill="none" stroke="#66f4ff" stroke-width="4.5" opacity="0.24" filter="url(#rp_win_bloom)"/>
+
+  <!-- Main glowing rounded cyan panoramic window frame (overscanned for parallax safety) -->
+  <path fill="url(#rp_win_frame_grad)" fill-rule="evenodd"
+        d="M-36,-36 H1060 V418 H-36 Z
+           M19,-12 C15,3 14,14 14,26 L14,344 C14,366 26,381 48,381 L946,381 C968,381 981,366 981,344 L981,26 C981,14 979,3 974,-12 Z"/>
+
+  <!-- Subtle crisp inner rim catchlight -->
+  <path d="M19,-10 C15,4 14,14 14,26 L14,344 C14,366 26,381 48,381 L946,381 C968,381 981,366 981,344 L981,26 C981,14 979,4 974,-10"
+        fill="none" stroke="#98ffff" stroke-width="1.4" opacity="0.80"/>
+
+  <!-- Horizontal windowsill surface & multi-step bevels -->
+  <rect x="-36" y="381" width="1096" height="19.5" fill="url(#rp_sill_top)"/>
+  <line x1="-36" y1="390.5" x2="1060" y2="390.5" stroke="#62dce8" stroke-width="1.2" opacity="0.82"/>
+  <rect x="-36" y="393" width="1096" height="5.2" fill="#92f6fc" opacity="0.78"/>
+  <rect x="-36" y="400.5" width="1096" height="14" fill="url(#rp_sill_bevel)"/>
+  <line x1="-36" y1="402.5" x2="1060" y2="402.5" stroke="#020c36" stroke-width="1.8" opacity="0.85"/>
+
+  <!-- Dark charcoal/teal sleeping mat flush on windowsill under Lucy (x=176..628) -->
+  <path d="M180,392 C186,390.5 198,390.5 218,390.5 L614,390.5 C622,390.5 626,392 627,396 L626,403 C623,404.5 616,405 606,405 L190,405 C180,405 176,402.5 177,397.5 C177,394.5 178,393 180,392 Z"
+        fill="url(#rp_mat_grad)"/>
+  <path d="M185,392 L620,392" stroke="#1f4668" stroke-width="1.0" opacity="0.6"/>
+  <path d="M180,403.5 L625,403.5" stroke="#020b24" stroke-width="1.8" opacity="0.9"/>
+</g>
+<!-- SPLIT_PILLOWS -->
+<g id="part-pillows">
+  <!-- Soft grounded cast shadows from pillows onto bright cyan windowsill -->
+  <path d="M724,383 L734,381 L804,398 L810,404 L764,404 L722,387 Z" fill="url(#rp_pillow_cast_l)" filter="url(#rp_pillow_midblur)"/>
+  <path d="M782,394 L922,389 C940,389 956,394 970,400 L970,405 L782,405 Z" fill="url(#rp_pillow_cast_r)" filter="url(#rp_pillow_midblur)"/>
+  <path d="M944,394 L974,403 L974,408 L944,403 Z" fill="#2c60a8" opacity="0.42" filter="url(#rp_micro_blur)"/>
+
+  <!-- BACK PILLOW (x=799..963, y=339..405 — silky luminous right-dome shading, no artificial stripe!) -->
+  <g>
+    <path d="M844,344 C874,339 906,343 936,352 C950,357 961,362 963,366 C963,370 951,379 933,389 C910,400 878,406 848,405 C824,404 806,396 799,389 Z"
+          fill="url(#rp_pb_base)"/>
+    <g clip-path="url(#rp_pillow_back_clip)">
+      <!-- Soft broad sky-blue/cyan illuminated upper-right pillow swell -->
+      <path d="M858,346 C894,344 930,350 963,366 C950,380 920,390 886,390 C866,389 852,379 848,366 Z"
+            fill="url(#rp_pb_hi)" filter="url(#rp_pillow_blur)"/>
+      <!-- Luminous soft cyan rim glow hugging the right-side belly curve -->
+      <path d="M892,382 C920,381 946,374 962,366 C954,376 936,384 912,388 C898,390 886,387 892,382 Z"
+            fill="#4ec8ff" opacity="0.65" filter="url(#rp_pillow_midblur)"/>
+      <!-- Smooth dark-cobalt under-edge shadow tucked along the lower lip -->
+      <path d="M800,386 C836,387 884,389 928,382 C944,379 956,372 963,367 L965,409 L798,409 Z"
+            fill="#061958" opacity="0.78" filter="url(#rp_pillow_midblur)"/>
+      <!-- Soft ambient cobalt bounce along bottom edge -->
+      <path d="M834,401 C868,404 906,397 938,383" fill="none" stroke="#1e5cc2" stroke-width="2.2" opacity="0.58" filter="url(#rp_micro_blur)"/>
+      <!-- Deep occluded contact shadow cast by front pillow onto back pillow -->
+      <path d="M840,342 L900,340 C882,362 854,382 818,403 L795,392 Z"
+            fill="#05144a" opacity="0.86" filter="url(#rp_pillow_midblur)"/>
+    </g>
+  </g>
+
+  <!-- FRONT PLUMP PILLOW (x=729..905, y=297..401 — soft organic cyan-to-cobalt folds matching original!) -->
+  <g>
+    <path d="M729,380 C738,354 758,327 785,310 C802,300 818,296 832,298 C840,299 846,300 856,299 C872,297 890,298 905,303 C903,318 886,343 861,365 C838,384 812,398 796,401 C788,402 768,396 749,389 C737,385 729,383 729,380 Z"
+          fill="url(#rp_pf_base)"/>
+    <g clip-path="url(#rp_pillow_front_clip)">
+      <!-- Luminous icy-cyan left & upper-crown dome with feathered organic falloff -->
+      <path d="M729,380 C739,349 764,322 795,307 C811,299 826,297 846,299 C868,299 888,299 902,303 C876,308 848,314 826,325 C809,334 806,348 801,366 C796,380 793,390 791,397 C766,393 743,386 729,380 Z"
+            fill="#56f5ff" opacity="0.84" filter="url(#rp_pillow_midblur)"/>
+
+      <!-- Soft azure pillowy transition roll sweeping organically across upper-center -->
+      <path d="M806,344 C812,324 824,312 846,305 C864,299 885,299 904,303 C888,316 864,332 840,349 C822,363 808,378 794,397 C796,378 801,360 806,344 Z"
+            fill="url(#rp_pf_top_roll)" opacity="0.86" filter="url(#rp_pillow_blur)"/>
+
+      <!-- Soft fabric pucker dimple on bright cyan left face near (776, 352) -->
+      <path d="M776.0,347.5 C778.0,348.5 778.8,351.2 777.5,354.5 C776.2,357.0 774.4,356.2 773.4,353.8 C772.6,351.4 774.0,347.5 776.0,347.5 Z"
+            fill="#28b8ee" opacity="0.34" filter="url(#rp_micro_blur)"/>
+
+      <!-- Sculpted organic cobalt-blue recessed fold pocket with wavy upper scallop (x=792..848, y=330..396) -->
+      <path d="M792,396 C795,378 803,358 814,344 C820,337 826,337 834,334 C840,332 845,328 852,326 C842,338 827,351 815,365 C804,378 797,389 794,398 Z"
+            fill="url(#rp_pf_pinch_shadow)" filter="url(#rp_pillow_midblur)"/>
+
+      <!-- Sinuous luminous sky-blue fold ridge sweeping diagonally from pinch (794,396) to corner (904,304) -->
+      <path d="M794,396 C806,378 824,355 848,337 C870,320 890,310 904,304 C902,309 887,322 866,339 C843,357 817,379 796,399 Z"
+            fill="url(#rp_pf_ridge_hi)" filter="url(#rp_pillow_midblur)"/>
+      <!-- Crisp bright cyan inner fold piping catchlight right along the lower pinch -->
+      <path d="M794,395 C804,380 818,363 836,348" fill="none" stroke="#6ce8ff" stroke-width="1.4" stroke-linecap="round" opacity="0.72" filter="url(#rp_micro_blur)"/>
+
+      <!-- Main rich cobalt-blue right-underside shadow plane -->
+      <path d="M796,399 C816,380 842,356 868,335 C887,320 900,310 906,305 L910,316 L878,364 L826,399 Z"
+            fill="url(#rp_pf_shadow_plane)"/>
+
+      <!-- Soft dark-indigo crease hollow tucked just below the diagonal ridge -->
+      <path d="M799,395 C816,378 840,358 864,340 C848,362 824,382 802,397 Z"
+            fill="#07226c" opacity="0.72" filter="url(#rp_pillow_midblur)"/>
+
+      <!-- Soft luminous blue ambient bounce along lower-right outer curve -->
+      <path d="M800,398 C832,385 866,361 893,327 C900,318 904,311 906,306"
+            fill="none" stroke="#2c7ce0" stroke-width="2.4" opacity="0.58" filter="url(#rp_pillow_midblur)"/>
+
+      <!-- Soft bottom seam edge & underside shadow strip -->
+      <path d="M731,381 C752,388 776,395 794,398" fill="none" stroke="#2692e4" stroke-width="1.6" opacity="0.76" filter="url(#rp_micro_blur)"/>
+      <path d="M730,383 C752,390 776,397 795,400 L796,403 L728,386 Z" fill="#0d4298" opacity="0.82"/>
+      <!-- Soft top-crown luminous cyan rim -->
+      <path d="M740,360 C758,331 786,310 824,299 C846,300 878,298 902,302"
+            fill="none" stroke="#78fbff" stroke-width="1.6" opacity="0.74" filter="url(#rp_micro_blur)"/>
+    </g>
+  </g>
+</g>
+<!-- SPLIT_SOFA -->
+<g id="part-sofa">
+  <!-- Full continuous 5-section sofa backrest (continues cleanly behind David for parallax) -->
+  <path d="M95,416 C95,407 101,403 112,403 L882,403 C892,403 897,407 897,416 L902,522 L90,522 Z"
+        fill="url(#rp_sofa_back_body)"/>
+
+  <!-- Scalloped luminous cyan-blue top lip highlights per backrest cushion (crisp height y=405..420!) -->
+  <!-- Cushion 1 (x=103..221) -->
+  <path d="M103,413 C105,407 111,405 124,405 L208,405 C216,405 220,407 222,412 L222,420 L103,420 Z"
+        fill="url(#rp_lip_bright)"/>
+  <!-- Cushion 2 (x=224..361) -->
+  <path d="M224,412 C226,407 230,405 238,405 L348,405 C356,405 360,407 362,412 L362,420 L224,420 Z"
+        fill="url(#rp_lip_dim)"/>
+  <!-- Cushion 3 (x=364..639, behind David) -->
+  <path d="M364,412 C366,407 371,405 380,405 L624,405 C633,405 638,407 640,412 L640,420 L364,420 Z"
+        fill="url(#rp_lip_mid)"/>
+  <!-- Cushion 4 (x=642..773) -->
+  <path d="M642,412 C644,407 649,405 657,405 L760,405 C768,405 772,407 774,412 L774,420 L642,420 Z"
+        fill="url(#rp_lip_bright)"/>
+  <!-- Cushion 5 (x=776..890) -->
+  <path d="M776,412 C778,407 783,405 791,405 L872,405 C882,405 888,408 890,414 L890,420 L776,420 Z"
+        fill="url(#rp_lip_mid)"/>
+  <!-- Pillows cast shadow falling softly onto top edge of Cushion 5 -->
+  <path d="M776,403 L866,403 L858,410 L778,410 Z" fill="#030a2e" opacity="0.72"/>
+
+  <!-- Subtle ambient occlusion shadow behind David on center backrest -->
+  <path d="M402,404 L588,404 L598,520 L392,520 Z" fill="#01041c" opacity="0.52" filter="url(#rp_soft_blur)"/>
+
+  <!-- Backrest 4 crisp vertical seams (x=223, 363, 641, 775) -->
+  <g stroke="#000522" stroke-linecap="round">
+    <line x1="223" y1="406" x2="223" y2="517" stroke-width="3.0"/>
+    <line x1="363" y1="406" x2="363" y2="517" stroke-width="3.0"/>
+    <line x1="641" y1="406" x2="641" y2="517" stroke-width="3.0"/>
+    <line x1="775" y1="406" x2="775" y2="517" stroke-width="3.0"/>
+  </g>
+  <!-- Subtle dark scalloped V-notches where cushion tops curve into vertical seams -->
+  <g fill="#010628" opacity="0.88">
+    <path d="M217,404 Q223,406 223,413 Q223,406 229,404 Z"/>
+    <path d="M357,404 Q363,406 363,413 Q363,406 369,404 Z"/>
+    <path d="M635,404 Q641,406 641,413 Q641,406 647,404 Z"/>
+    <path d="M769,404 Q775,406 775,413 Q775,406 781,404 Z"/>
+  </g>
+
+  <!-- Deep curved horizontal crevice between backrest and seat cushions (softly rounded at cushion corners) -->
+  <path d="M76,518 C110,516 205,516 223,520 C241,516 345,516 363,520 C382,516 622,516 641,520 C660,516 758,516 775,520 C794,516 880,516 912,518 L912,523 L76,523 Z"
+        fill="#010628"/>
+
+  <!-- SEAT CUSHIONS (glossy perspective cushions with luminous sky-blue top ridge, y=520..584) -->
+  <path d="M76,520 L912,520 L950,552 C954,556 955,561 955,568 L955,584 L29,584 L29,568 C29,561 30,556 35,552 Z"
+        fill="url(#rp_seat_grad)"/>
+  <!-- Soft extra icy-blue glossy reflection band across top of seat cushions -->
+  <path d="M54,536 L934,536 L950,552 L34,552 Z" fill="url(#rp_seat_sheen)"/>
+
+  <!-- Subtle darker shading on outer left & right ends of seat near armrests -->
+  <path d="M76,520 L118,520 L84,558 L84,584 L29,584 L29,564 C29,557 32,553 38,548 Z"
+        fill="#041552" opacity="0.22"/>
+  <path d="M912,520 L870,520 L904,558 L904,584 L955,584 L955,564 C955,557 952,553 946,548 Z"
+        fill="#041552" opacity="0.22"/>
+
+  <!-- Subtle ambient shadow cast by David on center seat cushion -->
+  <path d="M385,520 L615,520 L628,584 L372,584 Z" fill="#01072e" opacity="0.45" filter="url(#rp_soft_blur)"/>
+
+  <!-- 4 Perspective Seat Cushion Seams radiating forward -->
+  <!-- Seam 1: (223,519) -> (180,555) -> (178,584) -->
+  <path d="M223,519 L180,555 L178,584" fill="none" stroke="#010834" stroke-width="3.0" stroke-linejoin="round"/>
+  <path d="M225.5,520 L183,556 L181,584" fill="none" stroke="#4688eb" stroke-width="1.2" opacity="0.5"/>
+  <!-- Seam 2: (363,519) -> (344,555) -> (342,584) -->
+  <path d="M363,519 L344,555 L342,584" fill="none" stroke="#010834" stroke-width="3.0" stroke-linejoin="round"/>
+  <path d="M365.5,520 L347,556 L345,584" fill="none" stroke="#4688eb" stroke-width="1.2" opacity="0.45"/>
+  <!-- Seam 3: (641,519) -> (665,555) -> (667,584) -->
+  <path d="M641,519 L665,555 L667,584" fill="none" stroke="#010834" stroke-width="3.0" stroke-linejoin="round"/>
+  <path d="M638.5,520 L662,556 L664,584" fill="none" stroke="#4688eb" stroke-width="1.2" opacity="0.45"/>
+  <!-- Seam 4: (775,519) -> (819,555) -> (821,584) -->
+  <path d="M775,519 L819,555 L821,584" fill="none" stroke="#010834" stroke-width="3.0" stroke-linejoin="round"/>
+  <path d="M772.5,520 L816,556 L818,584" fill="none" stroke="#4688eb" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- Subtle scalloped pinch shadows at front ridge of each seat seam -->
+  <path d="M174,554 L180,559 L186,554 Z" fill="#03104c" opacity="0.65"/>
+  <path d="M338,554 L344,559 L350,554 Z" fill="#03104c" opacity="0.65"/>
+  <path d="M659,554 L665,559 L671,554 Z" fill="#03104c" opacity="0.65"/>
+  <path d="M813,554 L819,559 L825,554 Z" fill="#03104c" opacity="0.65"/>
+
+  <!-- LEFT PERSPECTIVE ARMREST (x=-36..106, y=402..584) -->
+  <g id="rp-armrest-left">
+    <polygon points="88,408 106,403 98,518 72,526" fill="url(#rp_arm_recess)"/>
+    <polygon points="19,426 88,408 72,526 35,552 30,564 30,584 19,584" fill="url(#rp_arm_inner_l)"/>
+    <polygon points="35,431 89,417 87,441 33,454" fill="#9a86ff" opacity="0.24" filter="url(#rp_soft_blur)"/>
+    <polygon points="-36,416 106,402 19,426 -36,427" fill="url(#rp_arm_top_l)"/>
+    <line x1="19" y1="426" x2="106" y2="402.5" stroke="#7ad8ff" stroke-width="1.6"/>
+    <polygon points="-36,427 19,426 19,584 -36,584" fill="url(#rp_arm_front_l)"/>
+    <line x1="19" y1="426" x2="19" y2="584" stroke="#62b2ff" stroke-width="1.6" opacity="0.88"/>
+    <line x1="17.5" y1="426" x2="17.5" y2="584" stroke="#03134a" stroke-width="1.4"/>
+    <!-- Glowing white-magenta LED light slit -->
+    <polygon points="39,434.5 87,421.5 87,430 39,443" fill="#ee96ff" opacity="0.62" filter="url(#rp_led_glow)"/>
+    <polygon points="40,435 86.5,422.2 86.5,429.2 40,442" fill="#fff2ff"/>
+    <polygon points="40.5,435.8 86,423 86,428.5 40.5,441.2" fill="#ffffff"/>
+  </g>
+
+  <!-- RIGHT PERSPECTIVE ARMREST (x=888..1060, y=402..584) -->
+  <g id="rp-armrest-right">
+    <polygon points="888,404 904,405 914,526 892,518" fill="url(#rp_arm_recess)"/>
+    <polygon points="904,405 983,425 983,584 955,584 955,564 950,552 914,526" fill="url(#rp_arm_inner_r)"/>
+    <polygon points="907,417 963,432 963,453 909,439" fill="#9a86ff" opacity="0.24" filter="url(#rp_soft_blur)"/>
+    <polygon points="904,405 1060,413 1060,426 983,425" fill="url(#rp_arm_top_r)"/>
+    <polygon points="908,406 948,406 992,424 983,425" fill="#8ef2ff" opacity="0.65"/>
+    <polygon points="904,405 944,405 954,410 912,410" fill="#1e3c68" opacity="0.52" filter="url(#rp_micro_blur)"/>
+    <polygon points="975,412 1030,414 1030,425 995,425" fill="#0d2254" opacity="0.68"/>
+    <line x1="904" y1="405" x2="983" y2="425" stroke="#8ee8ff" stroke-width="1.6" opacity="0.92"/>
+    <polygon points="983,425 1060,426 1060,584 983,584" fill="url(#rp_arm_front_r)"/>
+    <line x1="983" y1="425" x2="983" y2="584" stroke="#60b0ff" stroke-width="1.6" opacity="0.88"/>
+    <line x1="984.5" y1="425" x2="984.5" y2="584" stroke="#021042" stroke-width="1.4"/>
+    <!-- Glowing white-magenta LED light slit -->
+    <polygon points="910,419.5 959,432.5 959,442 910,428.5" fill="#ee96ff" opacity="0.62" filter="url(#rp_led_glow)"/>
+    <polygon points="911,420.2 958,433.2 958,440.5 911,427.8" fill="#fff2ff"/>
+    <polygon points="911.5,421 957.5,433.8 957.5,439.5 911.5,427" fill="#ffffff"/>
+  </g>
+</g>
+<!-- SPLIT_ARMREST_PROPS -->
+<g id="part-armrest-props">
+  <!-- 1. FAR-LEFT GREEN BOTTLE SLIVER (physically anchored to left armrest!) -->
+  <g id="rp-prop-left-sliver">
+    <path d="M-8,362 L2,362 C4,364 5,368 5,374 L5,408 C5,411 2,413 -2,413 L-8,413 Z" fill="#2a5a4e"/>
+    <rect x="-4" y="366" width="6" height="40" fill="#4c8c72" opacity="0.85"/>
+    <rect x="-1" y="370" width="3.5" height="28" fill="#82d2b0" opacity="0.7"/>
+    <rect x="-2" y="384" width="5.5" height="10" fill="#c2ebd8" opacity="0.72"/>
+    <rect x="-8" y="405" width="13" height="5" fill="#183842"/>
+  </g>
+
+  <!-- 2. RIGHT ARMREST TALL BEER BOTTLE WITH GOLDEN HORNED BULL/SKULL CREST (physically anchored to right armrest!) -->
+  <g id="rp-prop-right-bottle">
+    <!-- Subtle contact ambient occlusion shadow directly beneath bottle base -->
+    <ellipse cx="987.2" cy="416.8" rx="14.2" ry="2.6" fill="#06123a" opacity="0.46"/>
+    <path d="M982.5,309 L991,309 L991.6,341 C992,347 1001.5,353 1001.5,363 L1001.5,412 C1001.5,415 994.5,417 987,417 C979.5,417 973,415 973,412 L973,363 C973,353 981.5,347 981.8,341 Z"
+          fill="url(#rp_rbot_glass)"/>
+    <g clip-path="url(#rp_rbot_clip)">
+      <!-- Frosted pale white-lavender neck foil (y=309..323) -->
+      <rect x="981" y="309" width="12" height="14" fill="url(#rp_rbot_foil)"/>
+      <line x1="981" y1="323" x2="993" y2="323" stroke="#5a70c2" stroke-width="1.1"/>
+      <!-- Soft cyan window reflection down left neck & shoulder -->
+      <path d="M982,324 L985.5,324 L985.5,343 C985.5,349 978.5,355 978.5,363 L978.5,415 L973,415 L973,362 C973,353 981.5,347 981.8,341 Z"
+            fill="#88dcff" opacity="0.62"/>
+      <path d="M982,346 C978.5,350 975,355 975,361 L979,361 C979.5,355 982,350 984.5,347 Z"
+            fill="#c0f0ff" opacity="0.7" filter="url(#rp_micro_blur)"/>
+      <!-- Subtle glossy shoulder reflection dot near (985, 355) -->
+      <ellipse cx="985" cy="355" rx="2.0" ry="3.5" fill="#6a94e4" opacity="0.45" filter="url(#rp_micro_blur)"/>
+
+      <!-- Main wrap-around glossy purple-grey metallic label band (y=362..406) -->
+      <rect x="973" y="362" width="29" height="44" fill="url(#rp_rbot_label_bg)" opacity="0.92"/>
+      <!-- Soft antique-gold/silver upper header fading across cylinder -->
+      <rect x="973" y="362" width="15" height="6.8" fill="url(#rp_rbot_gold_hdr)"/>
+      <rect x="976" y="365.4" width="5.5" height="1.2" fill="#463e28" opacity="0.65"/>
+      <!-- Top & bottom thin silver-grey foil trim borders -->
+      <rect x="987" y="363.2" width="15" height="1.8" fill="#8898c0" opacity="0.75"/>
+      <rect x="987" y="403.5" width="15" height="1.6" fill="#7080aa" opacity="0.72"/>
+      <!-- Subtle dark shaded emblem/text block on right half of cylinder -->
+      <path d="M990,368 L998,368 L998,376 L990,376 Z" fill="#222a52" opacity="0.7" filter="url(#rp_micro_blur)"/>
+      <path d="M992,388 L999,388 L999,401 L992,401 Z" fill="#1e264c" opacity="0.62" filter="url(#rp_micro_blur)"/>
+
+      <!-- AUTHENTIC ANTIQUE-GOLD HORNED BULL / SKULL CREST MEDALLION (x=973..991, y=366..404) -->
+      <ellipse cx="981.5" cy="385" rx="9.8" ry="18.2" fill="#1e1514"/>
+      <ellipse cx="980.2" cy="385" rx="8.6" ry="16.8" fill="url(#rp_rbot_gold)"/>
+      <path d="M973.8,376.5 C975,370 980.5,369 984.2,373.5 C985.5,375.5 984.8,378.5 981.5,379.5 L974,379.5 Z"
+            fill="#f2ea9e" opacity="0.88"/>
+      <path d="M976,371.5 C978.5,371 981.5,372.5 982.8,376 C980.5,377 977.5,377 975.5,375 Z"
+            fill="#d4c278" opacity="0.65"/>
+      <path d="M982,375 C986,377.5 988.6,382 988.4,388.5 C988.2,394 985,397.8 981.5,399 C982.4,393 982.4,384 982,375 Z"
+            fill="#483828" opacity="0.88"/>
+      <path d="M972.8,377 C974.4,381.8 979,383.2 983.8,381 C986.2,379.8 987.8,377.5 988.4,375.8 C987.8,379.6 985.8,382.6 983,384 C978.8,385.6 974.2,383.6 972.8,379.5 Z"
+            fill="#281f18"/>
+      <path d="M973.4,378.6 C975.8,381.4 980.2,381.8 984,380"
+            fill="none" stroke="#e4e6d2" stroke-width="1.35"/>
+      <path d="M974.6,383.2 C977,382.5 980.8,382.6 982.6,383.8 L981.8,390.8 C981.4,394.4 980.2,397 978.6,397.4 C977,397 975.6,394.4 975.2,390.8 Z"
+            fill="#aeb6a4"/>
+      <path d="M974.8,383.8 C977,384.6 980.5,384.6 982.4,383.8 L982,386.2 C980.2,385.8 977,385.8 975.2,386.2 Z"
+            fill="#5c564a" opacity="0.78"/>
+      <path d="M976.6,387 L977.5,387 L977.4,395 L976.6,394.5 Z" fill="#686a5c" opacity="0.72"/>
+      <path d="M979.6,387 L980.5,387 L980.4,394.5 L979.6,395 Z" fill="#686a5c" opacity="0.72"/>
+      <path d="M977.8,386.5 L979.3,386.5 L979.1,393.5 L978,393.5 Z" fill="#d2d6c4" opacity="0.7"/>
+      <path d="M976.6,394.2 C977.6,395.8 979.6,395.8 980.6,394.2" fill="none" stroke="#5a584c" stroke-width="0.9" opacity="0.8"/>
+      <path d="M973.6,395 C975.8,400.2 981.4,401.2 985,396.8"
+            fill="none" stroke="#f4eeb4" stroke-width="2.0"/>
+      <path d="M973,404 L989,404 L987,411 L973,411 Z" fill="#829ec8" opacity="0.65" filter="url(#rp_micro_blur)"/>
+      <path d="M974,411.5 C980,415.5 994,415.5 1000.5,411.5" fill="none" stroke="#62a4ea" stroke-width="1.4" opacity="0.65"/>
+    </g>
+    <line x1="983" y1="309.5" x2="990.5" y2="309.5" stroke="#dcf8ff" stroke-width="1.1"/>
+  </g>
+
+  <!-- 3. FAR-RIGHT FAINT GLASS SHOULDER & DARK GREEN/SLATE SODA CAN (physically anchored to right armrest!) -->
+  <g id="rp-prop-right-can">
+    <ellipse cx="1019" cy="418.8" rx="11.5" ry="2.2" fill="#06123a" opacity="0.44"/>
+    <path d="M1012,380 C1016,374 1021,365 1024,354 L1032,354 L1032,382 Z" fill="#52b6ee" opacity="0.55"/>
+    <path d="M1015,379 C1018,374 1022,367 1024.5,358" fill="none" stroke="#96e8ff" stroke-width="1.5" opacity="0.72"/>
+    <path d="M1008,383 C1008,381 1014,380 1021,380 L1030,380 L1030,416 C1030,418 1024,419 1018,419 C1012,419 1008,417 1008,415 Z"
+          fill="url(#rp_rcan_body)"/>
+    <line x1="1009" y1="384" x2="1009" y2="415" stroke="#5ca6d8" stroke-width="1.1" opacity="0.65"/>
+    <path d="M1008,383 C1008,381 1014,380 1021,380 L1030,380 L1030,384 L1021,384 C1014,384 1008,384.5 1008,383 Z"
+          fill="#5ca2d8"/>
+    <path d="M1010,382.8 C1014,381.8 1022,381.8 1028,382.5" fill="none" stroke="#9ee4ff" stroke-width="1"/>
+    <rect x="1016" y="390.5" width="1.8" height="3.2" fill="#b4ecff" opacity="0.9"/>
+    <path d="M1023.5,389.5 C1020.5,389.5 1018.5,391 1018.8,393 C1019.2,394.8 1021.5,395 1024,394.2"
+          fill="none" stroke="#c0f0ff" stroke-width="2.0" stroke-linecap="round"/>
+    <ellipse cx="1021" cy="400.5" rx="3.8" ry="2.5" fill="#b878c8" opacity="0.75" filter="url(#rp_micro_blur)"/>
+    <path d="M1018,406.5 L1022.5,406 L1021,411 L1017.5,410.5 Z" fill="#84a8c8" opacity="0.65"/>
+  </g>
+</g>
+<!-- SPLIT_FG_PROPS -->
+<g id="part-fg-props">
+  <!-- 4. FOREGROUND COFFEE-TABLE GREEN SODA CAN (extended down to y=608 for vertical parallax safety!) -->
+  <g id="rp-prop-bl-can">
+    <path d="M224,551.5 C224,549.5 231,548.5 239,548.5 C247,548.5 254,549.5 254,551.5 L254,608 L224,608 Z"
+          fill="url(#rp_blcan_body)"/>
+    <path d="M242,553 L252,553 L252,576 L242,576 Z" fill="#6aa04d" opacity="0.45"/>
+    <rect x="247" y="554" width="2.5" height="23" fill="#92c86c" opacity="0.48" filter="url(#rp_micro_blur)"/>
+    <g fill="#d6f0de" opacity="0.86">
+      <rect x="244" y="566.5" width="2.0" height="2.8" rx="0.4"/>
+      <rect x="246.8" y="566.5" width="2.4" height="2.8" rx="0.4"/>
+      <rect x="250" y="566.2" width="1.8" height="3.0" rx="0.4"/>
+      <rect x="252.4" y="565.5" width="1.2" height="2.4" rx="0.3"/>
+    </g>
+    <g fill="#8cc468" opacity="0.62">
+      <rect x="242" y="558.5" width="4.5" height="1.5" rx="0.5"/>
+      <rect x="247.5" y="559" width="3.5" height="1.3" rx="0.5"/>
+      <rect x="243" y="562" width="6.5" height="1.4" rx="0.5"/>
+    </g>
+    <ellipse cx="239" cy="550.6" rx="15" ry="2.7" fill="url(#rp_blcan_rim)"/>
+    <ellipse cx="239" cy="550.4" rx="12.6" ry="1.9" fill="#3a74c6"/>
+    <ellipse cx="235.5" cy="550.6" rx="5.5" ry="1.1" fill="#183272" opacity="0.85"/>
+    <path d="M241,549.6 C245,549.4 249,549.8 251,550.6" fill="none" stroke="#c6f0ff" stroke-width="0.9"/>
+    <path d="M243.5,549.5 L246.2,544.8 C247,544 248.2,544.5 247.8,545.8 L246.2,549.5 Z"
+          fill="#8ad2ff" fill-opacity="0.65" stroke="#c8f0ff" stroke-width="0.6"/>
+  </g>
+
+  <!-- 5. FOREGROUND COFFEE-TABLE TRANSLUCENT GLASS BOTTLE (refined original glass reflections & refraction!) -->
+  <g id="rp-prop-bl-bottle">
+    <path d="M323.5,476 L335.5,476 C337.2,476 337.2,479.5 336.4,481.5 L336.4,484.5 C337.4,485.8 337.4,487.8 335.6,488.8 L338.2,518 C338.8,523.5 347.5,531 347.5,544 L347.5,608 L311.5,608 L311.5,544 C311.5,531 321.2,523.5 321.8,518 L323.4,488.8 C321.6,487.8 321.6,485.8 322.6,484.5 L322.6,481.5 C321.8,479.5 321.8,476 323.5,476 Z"
+          fill="url(#rp_blbot_glass)"/>
+    <g clip-path="url(#rp_blbot_clip)">
+      <!-- Deep translucent indigo interior glass body -->
+      <path d="M316,542 C316,533 323.5,524 325.5,518 L326,489 L333.2,489 L334.0,518 C336.0,524 341.2,533 341.2,545 L341.2,608 L316,608 Z"
+            fill="#0e1758" opacity="0.62"/>
+      <!-- Soft periwinkle-violet left-wall rim glow -->
+      <path d="M312.0,608 L312.0,544 C312.0,532 321.5,523.5 322.8,518 L324.2,489 L326.8,489 L325.6,518 C325.0,525 316.0,533 316.0,544 L316.0,608 Z"
+            fill="#5e6ad2" opacity="0.52" filter="url(#rp_micro_blur)"/>
+      <!-- Tapered soft cyan glass highlight hugging right neck edge (no blocky strip) -->
+      <path d="M333.6,489 L335.6,489 L337.6,518.5 L335.0,518.5 Z" fill="#68c2ff" opacity="0.72" filter="url(#rp_micro_blur)"/>
+      <path d="M334.8,489 L335.8,489 L337.6,518 L336.6,518 Z" fill="#a8eeff" opacity="0.70"/>
+      <!-- Subtle translucent shoulder liquid meniscus & glass refraction flecks -->
+      <path d="M318,529.5 C324,527.2 335,527.2 342,530.2 C335,532.8 324,532.8 318,529.5 Z"
+            fill="#607ec8" opacity="0.34" filter="url(#rp_micro_blur)"/>
+      <rect x="324.5" y="528.2" width="2.5" height="2.2" rx="0.8" fill="#92b4f0" opacity="0.48" filter="url(#rp_micro_blur)"/>
+      <rect x="330.0" y="528.0" width="3.0" height="2.2" rx="0.8" fill="#8eb4f4" opacity="0.44" filter="url(#rp_micro_blur)"/>
+      <!-- Sweeping cyan-white glass reflection curving down right shoulder into body -->
+      <path d="M334.2,519 C339.2,524 347.2,532 347.2,544 L347.2,608 L340.5,608 L340.5,545 C340.5,536 336.5,528 333.0,521.5 Z"
+            fill="url(#rp_blbot_spec)" opacity="0.84"/>
+      <!-- Bright tapered diagonal specular flare on curved right shoulder -->
+      <path d="M337.2,522.5 C341.8,527.5 346.2,534.5 346.5,542.5 C343.6,541.8 340.4,536.0 336.6,527.0 Z"
+            fill="#d4fbff" opacity="0.86" filter="url(#rp_med_blur)"/>
+      <path d="M339.2,526.0 C342.4,530.0 344.8,535.2 345.2,540.5 C343.4,539.8 341.2,535.2 338.8,529.5 Z"
+            fill="#f2ffff" opacity="0.82" filter="url(#rp_micro_blur)"/>
+      <!-- Crisp outer cyan vertical rim separated by thin dark inner refraction groove -->
+      <rect x="343.2" y="544" width="2.2" height="62" fill="#92ecff" opacity="0.72" filter="url(#rp_micro_blur)"/>
+      <rect x="341.4" y="546" width="1.3" height="60" fill="#1b3a8e" opacity="0.65"/>
+      <rect x="339.2" y="546" width="1.6" height="60" fill="#5296ec" opacity="0.48" filter="url(#rp_micro_blur)"/>
+      <!-- Subtle muted translucent bottle label on lower-left body -->
+      <path d="M313,553 L330,556 L330,576.5 L313,574.5 Z" fill="#44628c" opacity="0.48"/>
+      <g fill="#7aa0be" opacity="0.42" filter="url(#rp_micro_blur)">
+        <path d="M314.5,555.2 L328.5,557.2 L328.5,558.6 L314.5,556.6 Z"/>
+        <path d="M314.5,559.0 L325.5,560.6 L325.5,562.0 L314.5,560.4 Z"/>
+        <path d="M314.5,562.8 L328.2,564.8 L328.2,567.0 L314.5,565.0 Z"/>
+        <path d="M314.5,568.6 L326.8,570.4 L326.8,571.8 L314.5,570.0 Z"/>
+      </g>
+    </g>
+    <ellipse cx="329.5" cy="477.5" rx="6.4" ry="1.9" fill="#78bcfa" stroke="#a6e2ff" stroke-width="0.6"/>
+    <ellipse cx="329.5" cy="477.5" rx="4.4" ry="1.0" fill="#102464"/>
+    <path d="M322.5,486.2 C326,487.4 333,487.4 336.8,486.2" fill="none" stroke="#88dcff" stroke-width="1.25" opacity="0.85"/>
+    <line x1="334.0" y1="479.2" x2="335.0" y2="485.8" stroke="#b8f4ff" stroke-width="1.2" opacity="0.84"/>
+  </g>
+
+  <!-- 6. FOREGROUND TINY SILVER CAN EDGE PEEKING AT BOTTOM (extended down to y=608!) -->
+  <g id="rp-prop-tiny-can">
+    <path d="M298,572.5 C299,569.5 306,568.5 313,568.5 C321,568.5 327,570.5 328,573.5 L328,608 L298,608 Z"
+          fill="#2d529e"/>
+    <ellipse cx="313" cy="572.5" rx="14.5" ry="3.0" fill="#7ac6ff"/>
+    <ellipse cx="313" cy="572.8" rx="11.5" ry="1.9" fill="#3258a8"/>
+    <path d="M301,570.5 L303.5,567.2 L307.2,567.8 L305.8,570.8 Z" fill="#92d8ff" stroke="#c8f0ff" stroke-width="0.5"/>
+  </g>
+</g>
+<!-- CONTENT_END -->

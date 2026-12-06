@@ -1,0 +1,522 @@
+<!-- DEFS_START -->
+<defs>
+  <!-- Shirt midnight-navy black gradients -->
+  <linearGradient id="db_shirt_grad" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#040c32"/>
+    <stop offset="35%" stop-color="#020826"/>
+    <stop offset="100%" stop-color="#010620"/>
+  </linearGradient>
+  <linearGradient id="db_shirt_sleeve_l" x1="0" y1="0.2" x2="1" y2="0.8">
+    <stop offset="0%" stop-color="#030b30"/>
+    <stop offset="50%" stop-color="#020825"/>
+    <stop offset="100%" stop-color="#01051c"/>
+  </linearGradient>
+  <linearGradient id="db_shirt_sleeve_r" x1="1" y1="0.2" x2="0" y2="0.8">
+    <stop offset="0%" stop-color="#050e38"/>
+    <stop offset="40%" stop-color="#020828"/>
+    <stop offset="100%" stop-color="#010620"/>
+  </linearGradient>
+
+  <!-- Dark pants & cobalt knee panel gradients -->
+  <linearGradient id="db_pants_dark" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#091547"/>
+    <stop offset="55%" stop-color="#081343"/>
+    <stop offset="100%" stop-color="#060e37"/>
+  </linearGradient>
+  <linearGradient id="db_pants_center" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#050e48"/>
+    <stop offset="55%" stop-color="#04093d"/>
+    <stop offset="100%" stop-color="#03072d"/>
+  </linearGradient>
+  <linearGradient id="db_cobalt_l" x1="0.1" y1="0.2" x2="0.9" y2="0.8">
+    <stop offset="0%" stop-color="#2b4c8c"/>
+    <stop offset="60%" stop-color="#234180"/>
+    <stop offset="100%" stop-color="#19326c"/>
+  </linearGradient>
+  <linearGradient id="db_cobalt_r" x1="0.3" y1="0.1" x2="0.7" y2="0.9">
+    <stop offset="0%" stop-color="#2d4f92"/>
+    <stop offset="50%" stop-color="#244282"/>
+    <stop offset="100%" stop-color="#1a3470"/>
+  </linearGradient>
+
+  <!-- Olive-charcoal Edgerunners jacket gradients (lifted slightly to avoid overly dark shadows) -->
+  <linearGradient id="db_jacket_main" x1="0.2" y1="0.05" x2="0.8" y2="0.95">
+    <stop offset="0%" stop-color="#2e3848"/>
+    <stop offset="45%" stop-color="#283242"/>
+    <stop offset="80%" stop-color="#222b3c"/>
+    <stop offset="100%" stop-color="#1c2638"/>
+  </linearGradient>
+  <linearGradient id="db_jacket_wing_l" x1="0.3" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#273142"/>
+    <stop offset="100%" stop-color="#1c2639"/>
+  </linearGradient>
+  <linearGradient id="db_jacket_cuff_r" x1="0.2" y1="0.1" x2="0.8" y2="0.9">
+    <stop offset="0%" stop-color="#2a3444"/>
+    <stop offset="60%" stop-color="#222c3d"/>
+    <stop offset="100%" stop-color="#1b2536"/>
+  </linearGradient>
+
+  <!-- Slate-blue jacket stripes & dangling belt tabs -->
+  <linearGradient id="db_strap_blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#26478c"/>
+    <stop offset="50%" stop-color="#224082"/>
+    <stop offset="100%" stop-color="#1c3774"/>
+  </linearGradient>
+  <linearGradient id="db_strap_vert" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#27478b"/>
+    <stop offset="100%" stop-color="#1d3876"/>
+  </linearGradient>
+  <linearGradient id="db_tab_l" x1="1" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2b4b65"/>
+    <stop offset="55%" stop-color="#284863"/>
+    <stop offset="100%" stop-color="#345875"/>
+  </linearGradient>
+  <linearGradient id="db_tab_r" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#2b4b66"/>
+    <stop offset="60%" stop-color="#325572"/>
+    <stop offset="100%" stop-color="#3d617e"/>
+  </linearGradient>
+
+  <!-- Forearms & hands night-lit skin gradients (lifted to match original rich indigo-violet!) -->
+  <linearGradient id="db_skin_l" x1="0.3" y1="0" x2="0.7" y2="1">
+    <stop offset="0%" stop-color="#26266c"/>
+    <stop offset="45%" stop-color="#242466"/>
+    <stop offset="85%" stop-color="#201e5e"/>
+    <stop offset="100%" stop-color="#1c1a56"/>
+  </linearGradient>
+  <linearGradient id="db_skin_r" x1="0.7" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#27266a"/>
+    <stop offset="50%" stop-color="#252365"/>
+    <stop offset="100%" stop-color="#201d5c"/>
+  </linearGradient>
+
+  <!-- Translucent glass bottle gradients -->
+  <linearGradient id="db_bottle_glass" x1="0.15" y1="0.05" x2="0.85" y2="0.95">
+    <stop offset="0%" stop-color="#434383"/>
+    <stop offset="35%" stop-color="#484888"/>
+    <stop offset="72%" stop-color="#535498"/>
+    <stop offset="100%" stop-color="#5a5ba0"/>
+  </linearGradient>
+  <linearGradient id="db_bottle_hl" x1="0" y1="0" x2="1" y2="0.2">
+    <stop offset="0%" stop-color="#6d6eb2" stop-opacity="0.22"/>
+    <stop offset="55%" stop-color="#58599c" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#e058c2" stop-opacity="0.22"/>
+  </linearGradient>
+
+  <!-- Exact reference-sampled neon-magenta rim light gradients -->
+  <linearGradient id="db_mag_finger" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#d838b4"/>
+    <stop offset="45%" stop-color="#f042c2"/>
+    <stop offset="100%" stop-color="#ff62d4"/>
+  </linearGradient>
+  <linearGradient id="db_mag_edge_l" x1="0" y1="0" x2="0.4" y2="1">
+    <stop offset="0%" stop-color="#5b347a" stop-opacity="0.45"/>
+    <stop offset="28%" stop-color="#b459ba"/>
+    <stop offset="68%" stop-color="#ce60c5"/>
+    <stop offset="100%" stop-color="#dc52b4"/>
+  </linearGradient>
+  <linearGradient id="db_mag_edge_r" x1="0.8" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#623379" stop-opacity="0.5"/>
+    <stop offset="32%" stop-color="#9e50a2"/>
+    <stop offset="68%" stop-color="#dc4dc2"/>
+    <stop offset="100%" stop-color="#f54dc8"/>
+  </linearGradient>
+  <linearGradient id="db_mag_bottle" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#8558a5" stop-opacity="0.5"/>
+    <stop offset="28%" stop-color="#c664ca"/>
+    <stop offset="60%" stop-color="#d86ad4"/>
+    <stop offset="85%" stop-color="#c661be"/>
+    <stop offset="100%" stop-color="#8b4d9c" stop-opacity="0.7"/>
+  </linearGradient>
+  <linearGradient id="db_mag_thigh_l" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#593582" stop-opacity="0.45"/>
+    <stop offset="35%" stop-color="#a862b8"/>
+    <stop offset="75%" stop-color="#c459b6"/>
+    <stop offset="100%" stop-color="#d85ec0"/>
+  </linearGradient>
+  <linearGradient id="db_mag_thigh_r" x1="0.5" y1="0" x2="0.5" y2="1">
+    <stop offset="0%" stop-color="#9a5cb5" stop-opacity="0.55"/>
+    <stop offset="30%" stop-color="#d46ece"/>
+    <stop offset="70%" stop-color="#d662d0"/>
+    <stop offset="100%" stop-color="#e060d8"/>
+  </linearGradient>
+  <linearGradient id="db_mag_hem" x1="0" y1="0.5" x2="1" y2="0.5">
+    <stop offset="0%" stop-color="#7c3a7a" stop-opacity="0.55"/>
+    <stop offset="22%" stop-color="#a2448c"/>
+    <stop offset="55%" stop-color="#8c4886"/>
+    <stop offset="82%" stop-color="#aa589e"/>
+    <stop offset="100%" stop-color="#d84cb8"/>
+  </linearGradient>
+
+  <!-- Ultra-crisp cel-anime neon edge bloom -->
+  <filter id="db_glow_crisp" x="-12%" y="-12%" width="124%" height="124%">
+    <feGaussianBlur stdDeviation="0.4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+<!-- DEFS_END -->
+<!-- CONTENT_START -->
+<g id="part-david-body">
+
+  <!-- 1. SUBTLE ANGULAR CAST SHADOW ON SOFA BEHIND RIGHT ELBOW -->
+  <path d="M580,418 L612,462 C614,474 605,492 586,512 L568,504 L574,452 Z"
+        fill="#010726" opacity="0.18"/>
+
+  <!-- 2. DARK PANTS & INNER COBALT KNEE/THIGH PANELS (extended to y=596 for vertical parallax safety!) -->
+  <g id="db-pants">
+    <!-- Base dark pants silhouette spanning both thighs & center shadow -->
+    <path d="M402,596 L402,576 C397.5,567 395.5,556 396,545 C396.5,537 401,531 410,524 L440,518 L576,514 C592,519 606,527 615,536 C620,542 622,549 621,556 C619.5,564 616.5,570 613,576 L613,596 Z"
+          fill="url(#db_pants_dark)" stroke="#050b2c" stroke-width="1.2"/>
+
+    <!-- Deep dark center crotch/between-thighs shadow -->
+    <path d="M468,554 L552,554 L564,596 L464,596 Z" fill="url(#db_pants_center)"/>
+
+    <!-- Subtle inner thigh crease shadows -->
+    <path d="M412,535 C418,546 420,560 422,594" fill="none" stroke="#050c34" stroke-width="2" opacity="0.7"/>
+    <path d="M604,536 C600,548 598,562 596,594" fill="none" stroke="#050c34" stroke-width="2" opacity="0.7"/>
+
+    <!-- Viewer-Left Inner Cobalt Thigh/Knee Panel -->
+    <path d="M435,596 L435,576 C430,567 427.5,559 427.5,551.5 C427.5,544.5 432,539.5 438,538.5 C442.5,538.5 446.5,541.5 450,548 L461,576 L461,596 Z"
+          fill="url(#db_cobalt_l)" stroke="#0b1846" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- Left cobalt panel inner fold seam -->
+    <path d="M446,554 C443,558 441.5,562 444.5,567 L453,576"
+          fill="none" stroke="#0d1e54" stroke-width="1.6" stroke-linecap="round"/>
+
+    <!-- Viewer-Right Inner Cobalt Thigh/Knee Panel (exact V-notch knee fold) -->
+    <path d="M543,540.5
+             C548,545 554,548.5 560,548.5
+             C567,547.5 574,540.5 582,537.8
+             C589,536.2 595,540 596,548
+             C596.5,557 593,566.5 587.5,576
+             L587.5,596
+             L566.5,596
+             L566.5,576
+             C571.5,566 576.5,556.5 580.5,550.2
+             C574.5,556 567.5,564.2 559,565.5
+             C554.5,565.5 552,559.5 548,556
+             L539,552.5 Z"
+          fill="url(#db_cobalt_r)" stroke="#0a1643" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- Right cobalt panel dark crease fold -->
+    <path d="M585,547.5 C580.5,553.5 574.5,562 567.5,576"
+          fill="none" stroke="#0b194b" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M579.5,550.5 C583,548 585.5,547 586.5,547"
+          fill="none" stroke="#0b194b" stroke-width="1.3" stroke-linecap="round"/>
+
+    <!-- Pixel-Locked Cel-Shaded Magenta Rim Lights on Pants -->
+    <!-- Outer Left Thigh Rim -->
+    <path d="M396.5,559 C397.5,564.5 399,569.5 404,576"
+          fill="none" stroke="url(#db_mag_thigh_l)" stroke-width="1.8" stroke-linecap="round" filter="url(#db_glow_crisp)"/>
+
+    <!-- Outer Right Thigh Rim -->
+    <path d="M621,551 C620,557.5 618,564 615.5,570 L612.8,576"
+          fill="none" stroke="url(#db_mag_thigh_r)" stroke-width="2.2" stroke-linecap="round" filter="url(#db_glow_crisp)"/>
+
+    <!-- Right Cobalt Knee Underside Magenta Bounce (pixel-locked to y=565..558) -->
+    <path d="M557,565 C561.5,564.2 566.5,562.2 572,558"
+          fill="none" stroke="#c84db4" stroke-width="2.1" stroke-linecap="round" filter="url(#db_glow_crisp)"/>
+  </g>
+
+  <!-- 3. BLACK LONG-SLEEVE CREW-NECK SHIRT & ARMS -->
+  <g id="db-shirt">
+    <!-- Torso main body with exact slender negative-space gaps between arms and waist -->
+    <path d="M465,349
+             C476,360 490,368 505.5,369
+             C521,368 536,360 547,349
+             C557,349 568,351 575,355
+             C577.5,370 579.5,394 582.5,415
+             C585.5,434 590,450 591.5,461
+             C591.5,470 583.5,483 575,495
+             L567,505
+             C561,496 555,490 547,489
+             C551,481 557,472 561.5,462
+             C560.5,455 559,448 557,444
+             C555,452 553.5,466 551,482
+             L548,492
+             L463,492
+             C464,480 465,472 464.5,465
+             C461,460 458,454 455,448
+             C451.5,455 447.5,463 445,470
+             C445,482 448,496 451,512
+             C445,503 438,500 432,504
+             C427,507 424,512 422,516
+             C418,502 414,484 412,464
+             C412,454 415.5,440 420.5,424
+             C426.5,405 430.5,387 434.5,372
+             C436.5,363 443,356 451,353
+             Z"
+          fill="url(#db_shirt_grad)" stroke="#01051a" stroke-width="1"/>
+
+    <!-- Subtle sleeve depth shading & elbow folds -->
+    <path d="M435.5,371 C431.5,393 424.5,419 417.5,447 C414.5,459 415.5,477 421.5,511 L430.5,504 C424.5,480 424.5,461 428.5,444 C433.5,422 438.5,396 441.5,374 Z"
+          fill="url(#db_shirt_sleeve_l)" opacity="0.5"/>
+    <path d="M452,412 C450.5,431 446.5,451 444,468 C444,478 446.5,493 449.5,508"
+          fill="none" stroke="#000314" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M455,442 C458,452 461.5,459 465.5,466 C466.5,472 464.5,479 463.5,486"
+          fill="none" stroke="#000418" stroke-width="1.4" stroke-linecap="round"/>
+
+    <path d="M574,357 C577,381 581,411 587,445 C589.5,459 588.5,469 578,486 L568,501 L561,492 C572,477 580,467 580,457 C578,433 573,394 569,359 Z"
+          fill="url(#db_shirt_sleeve_r)" opacity="0.55"/>
+    <path d="M555,414 C557.5,434 561.5,452 562,461 C559.5,470 554,480 549,488"
+          fill="none" stroke="#000314" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Subtle anime torso & waist fabric drape creases (gives sculptural volume to black shirt!) -->
+    <path d="M465,435 C476,440 491,442 507,440 C521,438 534,434 544,429"
+          fill="none" stroke="#0d153e" stroke-width="1.2" stroke-linecap="round" opacity="0.20"/>
+    <path d="M468,464 C480,468 495,469 512,467 C525,465 537,461 546,457"
+          fill="none" stroke="#0c143a" stroke-width="1.1" stroke-linecap="round" opacity="0.18"/>
+    <path d="M424,458 C430,454 437,452 444,453"
+          fill="none" stroke="#0e1742" stroke-width="1.1" stroke-linecap="round" opacity="0.28"/>
+    <path d="M564,458 C571,454 578,453 585,455"
+          fill="none" stroke="#0e1742" stroke-width="1.1" stroke-linecap="round" opacity="0.28"/>
+
+    <!-- Subtle crew-neck collar rib band -->
+    <path d="M464,349 C475,361 490,369 505.5,370 C521,369 536,361 547.5,349"
+          fill="none" stroke="#0b123c" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M465.5,349 C476.5,359.5 490.5,367.5 505.5,368.5 C521,367.5 535.5,359.5 546,349"
+          fill="none" stroke="#030824" stroke-width="1.0" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4. CRUMPLED OLIVE-YELLOW EDGERUNNERS JACKET ON LAP -->
+  <g id="db-jacket">
+    <!-- Left Dangling Belt/Collar Strap Tab -->
+    <path d="M414,518 C404,524 391,532 385,537.5 C382.5,540 383.5,543.5 386.5,545 C389,546 392.5,544.5 396.5,541 C403.5,535 410.5,529.5 415,525.5 Z"
+          fill="url(#db_tab_l)" stroke="#0c1930" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M386.5,542.5 C393.5,537.5 404.5,529.5 413.5,522.5"
+          fill="none" stroke="#152b44" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+    <path d="M387,537.5 C394,532.5 403,526.5 411,520.5"
+          fill="none" stroke="#3f637e" stroke-width="1.0" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Right Dangling Belt/Collar Strap Tab -->
+    <path d="M573,505.5 C586,509.5 601,517 615,527.5 C622,533.5 627.5,539 630,543.5 C631,546 629,549 626,549 C623.5,549 620.5,546 615.5,540.5 C605.5,530.5 590,518.5 571.5,510 Z"
+          fill="url(#db_tab_r)" stroke="#0c1930" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M576,509.5 C590,515.5 606.5,527.5 622.5,544"
+          fill="none" stroke="#172e47" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+    <path d="M579,507.5 C593,513.5 609.5,524.5 625.5,540"
+          fill="none" stroke="#446983" stroke-width="1.1" stroke-linecap="round" opacity="0.48"/>
+
+    <!-- Small Flat Cobalt-Blue Collar Loop on Right -->
+    <path d="M567,502.5 C572,506 578,506.5 581.5,504 C583,502 579.5,498.5 572,497"
+          fill="none" stroke="#182f6a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M568,502.5 C572.5,505.5 577.5,506 580.5,503.8"
+          fill="none" stroke="#0a143a" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Left Wing of Jacket -->
+    <path d="M421.5,506.5 C416.5,511.5 411.5,519.5 410,526.5 C409,530.5 410.5,533 414.5,533 L434,533 L431.5,516 Z"
+          fill="url(#db_jacket_wing_l)" stroke="#0e1526" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M411,528 L432,529" fill="none" stroke="#101729" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M419,517 C422,521 426,525 429,528" fill="none" stroke="#11182b" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Main Central Crumpled Jacket Mass (exact bottom hem to y=563) -->
+    <path d="M448,510
+             C446,502 446.5,494 449.5,489
+             C454.5,484 466.5,482 480.5,481
+             C495,480.5 512,481 521,483
+             C526,484 528,487 531,486
+             C535,482 540,479 544,480
+             C548,482 551,487 553,492
+             L524,552
+             C516.5,557 507,561.5 499,563
+             C494.5,563.5 491,562 488,558.5
+             C484.5,554 480.5,550 476.5,547
+             L453,530 Z"
+          fill="url(#db_jacket_main)" stroke="#0f1526" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Cel-shaded deep cloth shadow pockets on Main Jacket -->
+    <path d="M448.5,499 C456,492 470,491 486,489 C496,494 503,502 506,509 C503,503 494,496 485,493 C472,494 458,496 449.5,503 Z"
+          fill="#161e2f" opacity="0.85"/>
+    <path d="M451,518 C459,520 468,525 471,535 L462,538 L451,527 Z"
+          fill="#151d2e" opacity="0.9"/>
+    <path d="M482,536 C487,543 492,549 500,545 C508,540 516,535 524,536 L521,553 C511,558.5 501,562.8 494,562 C489,560 484,553 479,547.5 Z"
+          fill="#161f30" opacity="0.88"/>
+    <path d="M528,488 C535,488 541,490 547,497 L551,492 C547,484 543,480 538,483 C535,485 532,487 528,488 Z"
+          fill="#182032" opacity="0.75"/>
+
+    <!-- Subtle lighter olive-slate cloth ridge highlights -->
+    <path d="M460,502 C469,497 480,497 488,504 C493,508 492,514 484,515 C474,515 464,511 460,502 Z"
+          fill="#2a3241" opacity="0.48"/>
+    <path d="M506,484 C515,483 523,486 529,493 L539,499 L533,504 L506,489 Z"
+          fill="#2a3241" opacity="0.42"/>
+
+    <!-- Crisp Studio Trigger Anime Fold Lineart Creases on Main Jacket -->
+    <g fill="none" stroke="#101627" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M448.5,499 C456,492 465,491 475,492 C483,490 490,489 498,494 C504,498 508,505 506,512 C504,515 498,514 494,514 C489,517 482,518 475,517" stroke-width="1.6"/>
+      <path d="M480,500 C484,504 487,508 490,511" stroke-width="1.6"/>
+      <path d="M501,502 C498,506 496,510 495,513" stroke-width="1.6"/>
+      <path d="M453,522 C459,522 465,526 468,532" stroke-width="1.5"/>
+      <path d="M486,533 C489,540 492,547 496,547 C501,546 508,539 514,536" stroke-width="1.5"/>
+      <path d="M527,487 C534,488 541,491 547,498" stroke-width="1.5"/>
+      <path d="M537,482 C540,485 543,489 545,492" stroke-width="1.3"/>
+      <path d="M487,554 C493,558.5 501,558.5 511,554" stroke-width="1.2" opacity="0.7"/>
+    </g>
+
+    <!-- Right Crumpled Sleeve / Rolled Cuff of Jacket -->
+    <path d="M563,504.5
+             C571,507.5 578,511.5 582,517.5
+             C585,521.5 588,526.5 587.5,530.5
+             C586.5,534.5 581,539 574,543
+             C569,545 565,544 562,541
+             C557,540 552,538 549,535
+             L551,518 Z"
+          fill="url(#db_jacket_cuff_r)" stroke="#0f1627" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M562,540 C564,532 570,524 579,520 C584,520 587,524 587.5,529.5 C584.5,534.5 577,540 569,544 C565,544 563,542 562,540 Z"
+          fill="#192132"/>
+    <g fill="none" stroke="#0f1627" stroke-linecap="round">
+      <path d="M562,540 C565,532 572,523 581,520" stroke-width="1.6"/>
+      <path d="M570,539 C575,533 581,528 586,527" stroke-width="1.5"/>
+      <path d="M571,517 C569,521 566,525 564,528" stroke-width="1.5"/>
+      <path d="M555,522 C559,524 562,526 565,529" stroke-width="1.3"/>
+    </g>
+
+    <!-- Crossing Slate-Blue Edgerunners Straps (EXACT pixel-sampled coordinates!) -->
+    <!-- Strap 1: Upper-left to top-center (underneath) -->
+    <path d="M459,494 L498.5,479.8 L504.5,482 L468,496 L461,495.5 Z"
+          fill="url(#db_strap_blue)" stroke="#0d1a3d" stroke-width="1.2" stroke-linejoin="round"/>
+
+    <!-- Strap 3: Slender vertical-diagonal hanging blue strap (exact 5px width!) -->
+    <path d="M512.5,503 L517.8,505.5 C513.5,517 509.5,529 506.5,540.5 C505,542.2 502.5,542.2 501.2,540 C504,528.5 508,516 512.5,503 Z"
+          fill="url(#db_strap_vert)" stroke="#0d1a3d" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M505.5,534.5 L508.5,535.5" stroke="#0d1a3d" stroke-width="1.1" stroke-linecap="round"/>
+
+    <!-- Strap 2: Long Main Diagonal Strap (on top, exact measured y-span!) -->
+    <path d="M471.5,482.2 L477.5,481.5 L504,491 L523,499.5 L541.5,508.5 L536,516 L517.5,506.2 L496,491 L470.5,485.5 Z"
+          fill="url(#db_strap_blue)" stroke="#0d1a3d" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- Subtle stitched top-edge highlight on crossing straps -->
+    <path d="M475,483 L503,492.5 L522,501 L538,509.5" fill="none" stroke="#4d70ad" stroke-width="0.85" stroke-linecap="round" opacity="0.55"/>
+    <path d="M514.5,505.5 C510.5,517 506.8,528.5 504.2,538.5" fill="none" stroke="#4a6ca8" stroke-width="0.75" stroke-linecap="round" opacity="0.50"/>
+    <path d="M521.5,499 L517.5,506" stroke="#0d1a3d" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Subtle Muted Plum-Magenta Rim Light along Jacket Bottom Hem (exact y=557..563) -->
+    <path d="M486.5,556.5 C490,560 493.5,563 498,563 C503.5,562.5 510,560 519,553.5"
+          fill="none" stroke="url(#db_mag_hem)" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. VIEWER-LEFT FOREARM, HAND & TRANSLUCENT GLASS BOTTLE -->
+  <g id="db-left-arm-bottle">
+    <!-- Left Forearm & Hand Base Silhouette -->
+    <path d="M427,514
+             C431,506 437,502 442,503
+             C446,504 449,509 451,516
+             C453,524 456,532 462,537
+             C466,540 470,545 473,552
+             C476,557 479,562 478,566
+             C477,569 479,572 479,574
+             C478,576 474,576 469,576
+             L458.5,576
+             C452.5,570 447.5,564 445.5,555
+             C442.5,546 437.5,536 432,525 Z"
+          fill="url(#db_skin_l)" stroke="#0c0c36" stroke-width="1.3" stroke-linejoin="round"/>
+
+    <!-- Dark shadow pocket directly beneath bottle base -->
+    <path d="M461,553 C465,557 472,558 477,556 L475,564 C470,564 464,562 460,559 Z"
+          fill="#0d1344" opacity="0.9"/>
+
+    <!-- Subtle inner forearm shadow & curled finger grooves -->
+    <path d="M454,532 C457,542 459,553 464,562" fill="none" stroke="#111042" stroke-width="1.7" stroke-linecap="round" opacity="0.7"/>
+    <path d="M464,564.5 C468.5,565 473.5,566 477,567" fill="none" stroke="#0a0a32" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M461,569.5 C467,570.5 473,571.2 478,571.2" fill="none" stroke="#0a0a32" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M461,574 C467,574.8 473,574.5 478,573.2" fill="none" stroke="#0a0a32" stroke-width="1.3" stroke-linecap="round"/>
+
+    <!-- Translucent Glass Bottle gripped in Left Hand -->
+    <g id="db-bottle">
+      <path d="M471.5,516
+               C473.5,514 478,514 480.8,516.5
+               C482,518 481.4,522 479.8,528
+               C478.2,534 476.8,537.5 476.5,540.5
+               C478.5,543 479.8,546.5 479.5,551
+               C478.8,554.5 476.5,556.5 472.8,557
+               C468.2,557.5 463.8,555 461.2,550.5
+               C459.5,546.5 459.5,542.5 461.5,539.5
+               C464,536 466.5,533.5 468,527.5
+               C469.5,521.5 470,517.5 471.5,516 Z"
+            fill="url(#db_bottle_glass)" stroke="#2b2c62" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M472,516.5 C474.5,515 477.8,515 480,517 C479.5,524 476.8,534.5 476,540.5 C478.2,543.5 479.2,547.5 478.5,551.8 C476.5,555 472.2,556.5 467.5,555.5 C463,554 460.5,548 461,543 C462,539 466.5,535 468.5,529 Z"
+            fill="url(#db_bottle_hl)"/>
+      <ellipse cx="476.1" cy="516.5" rx="4.1" ry="1.5" fill="#57589c" opacity="0.48"/>
+
+      <!-- Pixel-Locked Cel-Lit Magenta Rim along Right Edge of Bottle (x=478..479..475) -->
+      <path d="M478,531 C477,534.5 476,537.5 476.2,540.5 C478.2,543.2 479.3,547 479,551.5 C478.2,556 476.5,560.5 474.5,564.8"
+            fill="none" stroke="url(#db_mag_bottle)" stroke-width="2.1" stroke-linecap="round" filter="url(#db_glow_crisp)"/>
+      <!-- Crisp hot pink-white inner specular edge core on bottle -->
+      <path d="M476.8,541.5 C478.6,544.5 479.3,548 478.8,552"
+            fill="none" stroke="#ff8ee2" stroke-width="0.85" stroke-linecap="round" opacity="0.82"/>
+    </g>
+
+    <!-- Viewer-Left Forearm & Hand Outer Rim Light (exact x=439..445..458) -->
+    <path d="M439,538 C441.5,543 444,548 445.2,555 C446.5,561.5 449.2,567 454,571 L459.5,576"
+          fill="none" stroke="url(#db_mag_edge_l)" stroke-width="1.9" stroke-linecap="round" filter="url(#db_glow_crisp)"/>
+    <path d="M445.5,556 C446.8,561.5 449.4,566.5 453.8,570.5"
+          fill="none" stroke="#ff8ce0" stroke-width="0.78" stroke-linecap="round" opacity="0.74"/>
+
+    <!-- Delicate Curled Left Finger Pads Magenta Highlights -->
+    <path d="M470,566 C472.5,566.4 474.5,566.8 476,567.2"
+          fill="none" stroke="#b844a0" stroke-width="1.1" stroke-linecap="round" opacity="0.7"/>
+    <path d="M465,570.5 C469.5,571 473.5,571.4 477,571.2"
+          fill="none" stroke="#cf48b0" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M465,574.5 C470,574.8 474,574.2 477.5,572.8"
+          fill="none" stroke="#cf42ac" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 6. VIEWER-RIGHT FOREARM, HAND & 4 SCULPTED FINGERS -->
+  <g id="db-right-arm-hand">
+    <!-- Subtle dark-indigo folded inner thumb crease left of Finger 1 -->
+    <path d="M518,539 C513,540 508,543 506,547 C507,550 512,550 516.5,549 Z"
+          fill="#171950" stroke="#0d0d38" stroke-width="1.0" stroke-linejoin="round"/>
+
+    <!-- Forearm & Hand Base Silhouette with 4 sculpted fingers -->
+    <path d="M548,495
+             C551,489.5 556,488 560,489
+             C564,491 567,496.5 568,501.5
+             C564,507.5 557,518 551,528
+             C546,536 542.5,543 541,549
+             C540.2,552.5 538.8,554.5 536.5,554.5
+             C535.8,554.5 535.3,554 535,553.6
+             C534.2,555.2 532.5,556 530.5,555.8
+             C529.3,555.5 528.8,554.8 528.5,554.2
+             C527.8,555.8 525.8,556.5 523.8,556.2
+             C522.5,555.8 522,554.8 521.6,554
+             C520.6,554.2 518.5,554 517,552.8
+             C515.8,551.5 515.5,548.8 516,545
+             C516.8,539.5 519,534.5 524,528.5
+             C531,520.5 540,509.5 548,495 Z"
+          fill="url(#db_skin_r)" stroke="#0d0c36" stroke-width="1.3" stroke-linejoin="round"/>
+
+    <!-- Subtle forearm highlight -->
+    <path d="M546,499 C538,511 529,522 521,532 C524,525 534,514 546,499 Z"
+          fill="#28276a" opacity="0.4"/>
+
+    <!-- Crisp Finger separation crease lines -->
+    <g fill="none" stroke="#0d0c38" stroke-width="1.3" stroke-linecap="round">
+      <path d="M521.8,544 L521.6,553.5"/>
+      <path d="M528.6,544 L528.4,554.2"/>
+      <path d="M535.6,543.5 L535.4,553.6"/>
+    </g>
+
+    <!-- Pixel-Locked Cel-Lit Magenta Rim Shapes on Right Hand & 4 Fingers -->
+    <!-- Right wrist/side-of-hand tapering magenta wedge (exact x=548..541..538) -->
+    <path d="M548.5,531.2
+             C545.2,537 542.4,542.5 541,549.2
+             C540.4,552.8 538.8,554.6 536.6,554.6
+             C535.8,554.6 535.6,552.2 536.2,548.4
+             C537.3,550.5 538.3,550.8 539,548.8
+             C540.3,544.5 542.2,539.8 546.2,534 Z"
+          fill="url(#db_mag_edge_r)" filter="url(#db_glow_crisp)"/>
+    <!-- Finger 1 magenta cel-lit pad (x=516..521.5, y=546..554) -->
+    <path d="M516,546.2 C515.8,551.2 517,554 519.8,554 C521,554 521.6,553 521.6,551.4 C519.8,551.8 518,551 517.2,548.5 Z"
+          fill="url(#db_mag_finger)" filter="url(#db_glow_crisp)"/>
+    <!-- Finger 2 magenta cel-lit pad (x=522..528.2, y=550..556.6) -->
+    <path d="M522.1,550 C521.9,554 523.4,556.6 526,556.6 C527.6,556.6 528.3,555.2 528.3,553 C526.8,553.5 524.5,553.2 523.2,551.2 Z"
+          fill="url(#db_mag_finger)" filter="url(#db_glow_crisp)"/>
+    <!-- Finger 3 magenta cel-lit pad (x=529..535.2, y=549.5..556.2) -->
+    <path d="M528.9,549.8 C528.7,554 530.2,556.2 532.8,556.2 C534.5,556.2 535.3,554.8 535.3,552.6 C533.5,553.2 531.2,552.8 530,550.6 Z"
+          fill="url(#db_mag_finger)" filter="url(#db_glow_crisp)"/>
+    <!-- Crisp bright hot-pink neon rim cores on right wrist & curled fingertips -->
+    <path d="M542.0,542.5 C540.8,546.5 540.0,550.5 538.0,553.2" fill="none" stroke="#ff92e4" stroke-width="0.88" stroke-linecap="round" opacity="0.84"/>
+    <path d="M523.5,554.8 C524.8,555.8 526.5,555.8 527.5,554.6" fill="none" stroke="#ff8ee2" stroke-width="0.78" stroke-linecap="round" opacity="0.82"/>
+    <path d="M530.4,554.6 C531.6,555.5 533.4,555.5 534.4,554.2" fill="none" stroke="#ff8ee2" stroke-width="0.78" stroke-linecap="round" opacity="0.82"/>
+  </g>
+
+</g>
+<!-- CONTENT_END -->

@@ -1,0 +1,294 @@
+<!-- DEFS_START -->
+<defs>
+  <!-- Upper hair crown gradient (cool twilight blue-violet matching sampled #26346d -> #37438b) -->
+  <linearGradient id="dh_hair_top_grad" x1="466" y1="286" x2="528" y2="222" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#25346e"/>
+    <stop offset="34%" stop-color="#2d387a"/>
+    <stop offset="70%" stop-color="#334085"/>
+    <stop offset="100%" stop-color="#39488e"/>
+  </linearGradient>
+
+  <!-- Hair right-front curl subtle shading -->
+  <linearGradient id="dh_hair_curl_grad" x1="526" y1="226" x2="534" y2="256" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#37458d"/>
+    <stop offset="55%" stop-color="#2e3d7e"/>
+    <stop offset="100%" stop-color="#253470"/>
+  </linearGradient>
+
+  <!-- Deep midnight-navy undercut band gradient -->
+  <linearGradient id="dh_hair_dark_grad" x1="472" y1="282" x2="532" y2="244" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#071344"/>
+    <stop offset="50%" stop-color="#061248"/>
+    <stop offset="100%" stop-color="#07134a"/>
+  </linearGradient>
+
+  <!-- Shaved temple / back undercut gradient (brightened slightly to match sampled #222b62!) -->
+  <linearGradient id="dh_shaved_grad" x1="471" y1="284" x2="498" y2="296" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#152263"/>
+    <stop offset="55%" stop-color="#182568"/>
+    <stop offset="100%" stop-color="#1b286b"/>
+  </linearGradient>
+
+  <!-- Twilight-violet face & neck skin gradient (calibrated to exact sampled #212766 neck RGB for zero seam!) -->
+  <linearGradient id="dh_skin_grad" x1="490" y1="268" x2="525" y2="368" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#222a6e"/>
+    <stop offset="45%" stop-color="#212766"/>
+    <stop offset="78%" stop-color="#202664"/>
+    <stop offset="100%" stop-color="#1e235f"/>
+  </linearGradient>
+
+  <!-- Subtle right-cheek & neck shadow gradient -->
+  <linearGradient id="dh_neck_shade_grad" x1="510" y1="322" x2="532" y2="360" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#19205d" stop-opacity="0"/>
+    <stop offset="65%" stop-color="#181f5b" stop-opacity="0.44"/>
+    <stop offset="100%" stop-color="#141b56" stop-opacity="0.7"/>
+  </linearGradient>
+
+  <!-- Subtle forehead-to-temple cool skin modeling -->
+  <linearGradient id="dh_face_hi_grad" x1="500" y1="272" x2="538" y2="318" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#242e74" stop-opacity="0.3"/>
+    <stop offset="50%" stop-color="#222a6b" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#1b235f" stop-opacity="0.26"/>
+  </linearGradient>
+
+  <!-- Left eye sclera cerulean-lavender gradient (crisp luminous contrast matching original) -->
+  <linearGradient id="dh_sclera_L_grad" x1="511" y1="284" x2="520" y2="290.5" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#3f6ec0"/>
+    <stop offset="52%" stop-color="#4c76c4"/>
+    <stop offset="100%" stop-color="#5882ce"/>
+  </linearGradient>
+
+  <!-- Right eye sclera gradient -->
+  <linearGradient id="dh_sclera_R_grad" x1="531.8" y1="285.5" x2="534.2" y2="289" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#586ca8"/>
+    <stop offset="100%" stop-color="#425898"/>
+  </linearGradient>
+
+  <!-- Inner metallic chain gradient (whisper-fine cool muted silver-grey) -->
+  <linearGradient id="dh_chain_grad" x1="470" y1="354" x2="544" y2="395" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#393f5e"/>
+    <stop offset="28%" stop-color="#313756"/>
+    <stop offset="50%" stop-color="#282e4d"/>
+    <stop offset="76%" stop-color="#343a59"/>
+    <stop offset="100%" stop-color="#3a405f"/>
+  </linearGradient>
+
+  <!-- Outer metallic chain gradient -->
+  <linearGradient id="dh_chain_outer_grad" x1="469" y1="352" x2="544" y2="412" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#3c4261"/>
+    <stop offset="35%" stop-color="#333958"/>
+    <stop offset="52%" stop-color="#272d4b"/>
+    <stop offset="78%" stop-color="#343a59"/>
+    <stop offset="100%" stop-color="#3c4261"/>
+  </linearGradient>
+
+  <!-- Metallic pendant gradient -->
+  <linearGradient id="dh_pendant_grad" x1="506" y1="412" x2="509" y2="422" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#3f4565"/>
+    <stop offset="50%" stop-color="#313756"/>
+    <stop offset="100%" stop-color="#3c4262"/>
+  </linearGradient>
+
+  <!-- Clip path for clean head/face interior shading -->
+  <clipPath id="dh_head_clip">
+    <path d="M 531.0,267.0
+             C 533.0,271.5 534.4,276.6 535.0,281.6
+             L 535.8,289.4
+             L 538.9,293.3
+             C 539.1,293.9 538.2,295.0 536.8,295.9
+             C 538.1,297.3 538.8,299.6 539.1,302.6
+             C 539.4,305.5 539.4,307.8 539.8,310.6
+             C 540.3,313.5 541.0,316.0 541.5,317.8
+             C 541.9,319.2 541.6,320.0 540.3,320.7
+             C 536.9,322.3 532.4,324.4 527.5,326.8
+             C 526.8,331.5 525.8,338.2 524.8,344.4
+             C 529.2,347.4 536.8,351.4 544.6,354.8
+             C 541.2,360.8 531.5,367.2 518.5,370.8
+             C 512.0,372.2 503.0,372.4 494.5,370.4
+             C 483.8,367.4 475.5,361.8 471.6,354.6
+             C 478.2,350.8 485.0,346.4 488.2,341.2
+             C 489.6,335.2 489.5,326.0 489.1,318.0
+             C 483.4,311.2 475.4,303.6 470.4,295.2
+             C 469.2,292.4 468.9,288.8 469.6,285.8
+             C 476.0,278.8 486.0,270.4 496.5,266.8
+             C 507.0,264.8 521.0,265.2 531.0,267.0 Z"/>
+  </clipPath>
+</defs>
+<!-- DEFS_END -->
+<!-- CONTENT_START -->
+<g id="part-david-head">
+
+  <!-- 1. BASE SKIN SILHOUETTE: Head, Exact 3/4 Profile, Neck & Exposed Upper Chest -->
+  <path id="dh-skin-base"
+        d="M 531.0,267.0
+           C 533.0,271.5 534.4,276.6 535.0,281.6
+           L 535.8,289.4
+           L 538.9,293.3
+           C 539.1,293.9 538.2,295.0 536.8,295.9
+           C 538.1,297.3 538.8,299.6 539.1,302.6
+           C 539.4,305.5 539.4,307.8 539.8,310.6
+           C 540.3,313.5 541.0,316.0 541.5,317.8
+           C 541.9,319.2 541.6,320.0 540.3,320.7
+           C 536.9,322.3 532.4,324.4 527.5,326.8
+           C 526.8,331.5 525.8,338.2 524.8,344.4
+           C 529.2,347.4 536.8,351.4 544.6,354.8
+           C 541.2,360.8 531.5,367.2 518.5,370.8
+           C 512.0,372.2 503.0,372.4 494.5,370.4
+           C 483.8,367.4 475.5,361.8 471.6,354.6
+           C 478.2,350.8 485.0,346.4 488.2,341.2
+           C 489.6,335.2 489.5,326.0 489.1,318.0
+           C 483.4,311.2 475.4,303.6 470.4,295.2
+           C 469.2,292.4 468.9,288.8 469.6,285.8
+           C 476.0,278.8 486.0,270.4 496.5,266.8
+           C 507.0,264.8 521.0,265.2 531.0,267.0 Z"
+        fill="url(#dh_skin_grad)"/>
+
+  <!-- 2. NECK SHADING + 1:1 PIXEL-ACCURATE SILKY ANIME-UPSCALED ORIGINAL FACE PATCH -->
+  <g clip-path="url(#dh_head_clip)">
+    <!-- Subtle shadow under jawline & right neck (blends smoothly below feathered face patch) -->
+    <path d="M 527.8,325.8 C 522.0,327.0 515.5,326.5 509.0,322.0 C 514.5,328.0 519.8,334.0 521.8,344.5 L 526.2,347.5 L 530.0,325.0 Z"
+          fill="url(#dh_neck_shade_grad)"/>
+
+    <!-- Subtle soft neck-base shading near scoop collar -->
+    <path d="M 472.0,356.5 C 484.0,365.5 499.0,370.5 516.0,369.5 C 529.0,368.5 539.0,362.5 544.0,355.0 L 545.0,374.0 L 470.0,374.0 Z"
+          fill="#181c58" opacity="0.28"/>
+
+    <!-- 1:1 pixel-aligned silky denoised & anime-upscaled face patch from original frame -->
+    <!-- FACE_PATCH_DAVID -->
+  </g>
+
+  <!-- 3. NECK TENDONS & CLAVICLES (crisp vector continuation below smoothly feathered face patch) -->
+  <g id="dh-facial-lines">
+    <!-- Sternocleidomastoid (SCM) tendon line on neck -->
+    <path d="M 498.8,330.2 C 501.6,337.2 505.8,348.5 509.6,359.8"
+          fill="none" stroke="#141b55" stroke-width="1.08" stroke-linecap="round"/>
+    <!-- Very soft shadow alongside SCM tendon -->
+    <path d="M 498.2,331.5 C 501.0,338.5 504.8,349.0 508.5,359.8"
+          fill="none" stroke="#181f5a" stroke-width="1.75" stroke-linecap="round" opacity="0.3"/>
+    <!-- Subtle right neck tendon accent -->
+    <path d="M 524.2,344.8 C 523.2,348.2 522.4,351.2 521.8,354.0"
+          fill="none" stroke="#151b55" stroke-width="0.88" stroke-linecap="round" opacity="0.68"/>
+
+    <!-- Subtle collarbones (clavicles) -->
+    <path d="M 484.8,363.0 C 491.5,362.3 498.5,362.6 504.2,364.0"
+          fill="none" stroke="#141a54" stroke-width="1.02" stroke-linecap="round"/>
+    <path d="M 519.2,363.8 C 524.2,363.0 529.2,362.0 533.8,360.8"
+          fill="none" stroke="#151b55" stroke-width="0.98" stroke-linecap="round"/>
+  </g>
+
+  <!-- 7. TWO-TONE SPIKY SWEPT-UP HAIR (sub-pixel aligned +0.8px to eliminate crown edge halo) -->
+  <g id="dh-hair">
+    <!-- Upper Crown (lighter twilight slate-purple swept spikes) -->
+    <path id="dh-hair-crown"
+          d="M 468.8,291.4
+             C 468.2,288.4 467.0,286.4 464.8,285.4
+             C 463.6,284.8 463.0,283.8 463.5,283.0
+             C 465.0,282.0 466.4,281.4 467.6,280.2
+             C 469.2,274.6 473.6,267.6 480.2,260.4
+             C 486.2,253.6 491.2,247.3 494.4,241.0
+             L 495.6,245.5
+             C 501.5,241.8 509.0,235.2 516.8,226.8
+             L 517.8,231.5
+             C 520.8,228.5 523.4,225.2 525.5,221.8
+             C 528.8,227.4 532.0,235.2 533.8,243.4
+             C 534.5,248.2 534.3,253.0 533.1,256.5
+             L 530.6,257.4
+             L 529.8,244.8
+             L 522.4,245.6
+             L 504.4,254.6
+             L 474.8,277.6
+             L 470.8,287.8
+             Z"
+          fill="url(#dh_hair_top_grad)"/>
+
+    <!-- Subtle front-right curl shading on the hair peak -->
+    <path d="M 525.5,221.8
+             C 528.8,227.4 532.0,235.2 533.8,243.4
+             C 534.5,248.2 534.3,253.0 533.1,256.5
+             L 530.6,257.4
+             C 531.1,252.4 530.6,246.5 528.4,240.8
+             C 527.0,237.0 525.0,230.6 525.5,221.8 Z"
+          fill="url(#dh_hair_curl_grad)" opacity="0.5"/>
+
+    <!-- Deep Midnight-Navy Lower Undercut Band -->
+    <path id="dh-hair-dark-band"
+          d="M 470.8,287.0
+             C 470.8,282.0 473.0,275.4 478.6,268.8
+             C 485.4,261.2 495.8,253.2 505.8,246.4
+             L 506.2,252.2
+             C 513.0,247.6 520.4,243.2 528.0,240.2
+             L 528.6,247.0
+             L 530.2,245.2
+             C 531.2,249.6 531.2,254.0 530.6,257.6
+             L 534.8,258.8
+             L 532.0,260.8
+             L 536.2,262.4
+             L 532.0,264.2
+             L 535.6,267.4
+             C 532.4,266.8 529.2,266.6 526.4,267.6
+             L 521.0,264.8
+             L 519.0,266.0
+             C 512.5,265.3 504.2,265.5 496.5,267.6
+             C 488.2,271.0 478.4,278.2 470.8,287.0 Z"
+          fill="url(#dh_hair_dark_grad)"/>
+  </g>
+
+  <!-- 8. ULTRA-FINE DOUBLE METALLIC CHAIN NECKLACES WITH AUTHENTIC CROSSING POINTS & V-PENDANT -->
+  <g id="dh-chains">
+    <!-- SHORTER U-DRAPE CHAIN (starts outer-left at neck, crosses OVER long chain at ~(478, 372.5) and again on right at ~(537, 367.2)!) -->
+    <path d="M 472.2,350.6
+             C 469.2,352.0 468.2,354.8 469.5,358.2
+             C 471.6,363.4 475.2,369.0 479.8,374.2
+             C 487.8,382.8 497.5,388.8 506.2,388.8
+             C 514.8,388.8 524.8,380.4 534.0,370.8
+             C 538.4,366.2 542.6,360.8 545.0,355.6
+             C 545.8,353.6 545.0,351.8 543.4,350.8"
+          fill="none" stroke="url(#dh_chain_grad)" stroke-width="0.95" stroke-linecap="round"/>
+    <!-- Delicate metallic link micro-shimmer along U-drape chain -->
+    <path d="M 472.2,350.6
+             C 469.2,352.0 468.2,354.8 469.5,358.2
+             C 471.6,363.4 475.2,369.0 479.8,374.2
+             C 487.8,382.8 497.5,388.8 506.2,388.8
+             C 514.8,388.8 524.8,380.4 534.0,370.8
+             C 538.4,366.2 542.6,360.8 545.0,355.6
+             C 545.8,353.6 545.0,351.8 543.4,350.8"
+          fill="none" stroke="#53597c" stroke-width="0.52" stroke-dasharray="1.3 2.3" stroke-linecap="round" opacity="0.42"/>
+
+    <!-- LONGER V-DRAPE PENDANT CHAIN (starts inner-left, drops steeper through crossing at ~(478, 372.5) down to V-pendant, then up through right crossing at ~(537, 367.2)!) -->
+    <path d="M 474.5,352.6
+             C 474.2,357.8 475.6,365.0 478.2,372.5
+             C 482.2,381.8 493.5,399.0 506.0,412.2
+             L 509.0,412.2
+             C 519.2,399.5 529.2,382.0 537.0,367.2
+             C 540.0,361.4 542.2,356.2 543.0,351.6"
+          fill="none" stroke="url(#dh_chain_outer_grad)" stroke-width="0.98" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Delicate metallic link micro-shimmer along V-drape chain -->
+    <path d="M 474.5,352.6
+             C 474.2,357.8 475.6,365.0 478.2,372.5
+             C 482.2,381.8 493.5,399.0 506.0,412.2
+             L 509.0,412.2
+             C 519.2,399.5 529.2,382.0 537.0,367.2
+             C 540.0,361.4 542.2,356.2 543.0,351.6"
+          fill="none" stroke="#565c7f" stroke-width="0.54" stroke-dasharray="1.4 2.4" stroke-linecap="round" opacity="0.42"/>
+
+    <!-- SLEEK METALLIC V-TAG PENDANT (exact pixels x=506..509, y=412..422) -->
+    <g id="dh-pendant">
+      <!-- Outer beveled pendant body -->
+      <path d="M 505.8,412.0
+               L 509.2,412.0
+               L 508.8,421.0
+               L 507.6,422.0
+               L 506.4,420.4 Z"
+            fill="url(#dh_pendant_grad)"/>
+      <!-- Recessed dark vertical center slot -->
+      <path d="M 507.0,413.1 L 507.9,413.1 L 507.8,418.8 L 507.1,418.8 Z"
+            fill="#171d3e"/>
+      <!-- Subtle metallic left highlight rail -->
+      <line x1="506.4" y1="412.6" x2="506.7" y2="419.6" stroke="#4d5375" stroke-width="0.58" stroke-linecap="round"/>
+      <!-- Subtle metallic right highlight rail -->
+      <line x1="508.4" y1="412.6" x2="508.2" y2="420.6" stroke="#43496a" stroke-width="0.54" stroke-linecap="round"/>
+    </g>
+  </g>
+
+</g>
+<!-- CONTENT_END -->
